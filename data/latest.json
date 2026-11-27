@@ -1,0 +1,35 @@
+{
+  "retrieved_at": "2026-11-27T20:14:04.764620+00:00",
+  "enj": {
+    "eur": 0.01735647,
+    "usd": 0.01897942,
+    "last_updated_at": 1795810434
+  },
+  "items": [
+    {
+      "item": "arcanefragmentuncommon",
+      "status": "retrieved_unverified",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 1 hour ago 100 items 1.30"
+    },
+    {
+      "item": "arcanefragmentrare",
+      "status": "retrieved_unverified",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 2 hours ago 8 items 10.65"
+    },
+    {
+      "item": "arcanefragmentepic",
+      "status": "retrieved_unverified",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 2 hours ago 4 items 44.00"
+    },
+    {
+      "item": "luneribond",
+      "status": "retrieved_unverified",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 20 minutes ago 1 item 99,000"
+    },
+    {
+      "item": "enchantedislandscroll",
+      "status": "retrieved_unverified",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 3 minutes ago 1 item 5,100"
+    }
+  ]
+}
