@@ -1,35 +1,40 @@
 {
-  "retrieved_at": "2026-11-28T13:54:27.717845+00:00",
+  "retrieved_at": "2026-11-28T14:44:50.704469+00:00",
   "enj": {
-    "eur": 0.01685522,
-    "usd": 0.01845033,
-    "last_updated_at": 1795874059
+    "eur": 0.01692322,
+    "usd": 0.01852476,
+    "last_updated_at": 1795877080
   },
   "items": [
     {
       "item": "arcanefragmentuncommon",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 45 minutes ago 8 items 1.50"
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 1 hour ago 8 items 1.50"
     },
     {
       "item": "arcanefragmentrare",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 13 minutes ago 3 items 14.50"
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 23 minutes ago 2 items 14.50"
     },
     {
       "item": "arcanefragmentepic",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 14 minutes ago 1 item 46.00"
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 1 hour ago 1 item 46.00"
     },
     {
       "item": "luneribond",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 3 hours ago 1 item 99,000"
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 4 hours ago 1 item 99,000"
     },
     {
       "item": "enchantedislandscroll",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 11 minutes ago 2 items 5,350"
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 1 minute ago 1 item 5,350"
+    },
+    {
+      "item": "valortriadtranscendent",
+      "status": "retrieved_unverified",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 53 days ago 1 item 8,000.00"
     }
   ]
 }
