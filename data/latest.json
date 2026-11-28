@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-11-28T15:11:38.252151+00:00",
+  "retrieved_at": "2026-11-28T15:12:37.032556+00:00",
   "enj": {
     "eur": 0.01692,
     "usd": 0.01852124,
@@ -24,17 +24,17 @@
     {
       "item": "arcanefragmentrare",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 9 minutes ago 1 item 14.50",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 1 minute ago 3 items 15.50",
       "trades": [
         {
-          "age": "9 minutes ago",
-          "quantity": 1,
-          "sale_value": 14.5
+          "age": "1 minute ago",
+          "quantity": 3,
+          "sale_value": 15.5
         }
       ],
       "trade_count": 1,
-      "quantity": 1,
-      "average_unit_price": 14.5
+      "quantity": 3,
+      "average_unit_price": 15.5
     },
     {
       "item": "arcanefragmentepic",
@@ -69,10 +69,10 @@
     {
       "item": "enchantedislandscroll",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 1 minute ago 1 item 5,350",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 1 minutes ago 1 item 5,350",
       "trades": [
         {
-          "age": "1 minute ago",
+          "age": "1 minutes ago",
           "quantity": 1,
           "sale_value": 5350.0
         }
@@ -189,10 +189,10 @@
     {
       "item": "ruthlesspotion",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 1 minutes ago 11 items 130",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 2 minutes ago 11 items 130",
       "trades": [
         {
-          "age": "1 minutes ago",
+          "age": "2 minutes ago",
           "quantity": 11,
           "sale_value": 130.0
         }
