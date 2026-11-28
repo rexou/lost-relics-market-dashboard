@@ -1,9 +1,9 @@
 {
-  "retrieved_at": "2026-11-28T15:12:37.032556+00:00",
+  "retrieved_at": "2026-11-28T15:25:12.697346+00:00",
   "enj": {
-    "eur": 0.01692,
-    "usd": 0.01852124,
-    "last_updated_at": 1795878693
+    "eur": 0.01693787,
+    "usd": 0.01854079,
+    "last_updated_at": 1795879507
   },
   "items": [
     {
@@ -24,10 +24,10 @@
     {
       "item": "arcanefragmentrare",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 1 minute ago 3 items 15.50",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 12 minutes ago 3 items 15.50",
       "trades": [
         {
-          "age": "1 minute ago",
+          "age": "12 minutes ago",
           "quantity": 3,
           "sale_value": 15.5
         }
@@ -54,10 +54,10 @@
     {
       "item": "luneribond",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 4 hours ago 1 item 99,000",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 5 hours ago 1 item 99,000",
       "trades": [
         {
-          "age": "4 hours ago",
+          "age": "5 hours ago",
           "quantity": 1,
           "sale_value": 99000.0
         }
@@ -69,10 +69,10 @@
     {
       "item": "enchantedislandscroll",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 1 minutes ago 1 item 5,350",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 13 minutes ago 1 item 5,350",
       "trades": [
         {
-          "age": "1 minutes ago",
+          "age": "13 minutes ago",
           "quantity": 1,
           "sale_value": 5350.0
         }
@@ -129,10 +129,10 @@
     {
       "item": "elitemeleepotion",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 8 hours ago 1 item 1,280",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 9 hours ago 1 item 1,280",
       "trades": [
         {
-          "age": "8 hours ago",
+          "age": "9 hours ago",
           "quantity": 1,
           "sale_value": 1280.0
         }
@@ -144,10 +144,10 @@
     {
       "item": "bloodrageelixir",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 12 hours ago 1 item 3,600",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 13 hours ago 1 item 3,600",
       "trades": [
         {
-          "age": "12 hours ago",
+          "age": "13 hours ago",
           "quantity": 1,
           "sale_value": 3600.0
         }
@@ -174,10 +174,10 @@
     {
       "item": "precisionspeakpotion",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 3 hours ago 1 item 4,960",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 4 hours ago 1 item 4,960",
       "trades": [
         {
-          "age": "3 hours ago",
+          "age": "4 hours ago",
           "quantity": 1,
           "sale_value": 4960.0
         }
@@ -189,10 +189,10 @@
     {
       "item": "ruthlesspotion",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 2 minutes ago 11 items 130",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 14 minutes ago 11 items 130",
       "trades": [
         {
-          "age": "2 minutes ago",
+          "age": "14 minutes ago",
           "quantity": 11,
           "sale_value": 130.0
         }
@@ -219,10 +219,10 @@
     {
       "item": "dracojuice",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 4 hours ago 6 items 415",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 5 hours ago 6 items 415",
       "trades": [
         {
-          "age": "4 hours ago",
+          "age": "5 hours ago",
           "quantity": 6,
           "sale_value": 415.0
         }
