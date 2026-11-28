@@ -1,9 +1,9 @@
 {
-  "retrieved_at": "2026-11-28T15:47:51.995496+00:00",
+  "retrieved_at": "2026-11-28T15:50:20.342007+00:00",
   "enj": {
-    "eur": 0.01688464,
-    "usd": 0.01848253,
-    "last_updated_at": 1795880864
+    "eur": 0.01688562,
+    "usd": 0.0184836,
+    "last_updated_at": 1795881014
   },
   "items": [
     {
@@ -24,10 +24,10 @@
     {
       "item": "arcanefragmentrare",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 35 minutes ago 3 items 15.50",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 37 minutes ago 3 items 15.50",
       "trades": [
         {
-          "age": "35 minutes ago",
+          "age": "37 minutes ago",
           "quantity": 3,
           "sale_value": 15.5
         }
@@ -69,10 +69,10 @@
     {
       "item": "enchantedislandscroll",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 36 minutes ago 1 item 5,350",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 38 minutes ago 1 item 5,350",
       "trades": [
         {
-          "age": "36 minutes ago",
+          "age": "38 minutes ago",
           "quantity": 1,
           "sale_value": 5350.0
         }
@@ -189,10 +189,10 @@
     {
       "item": "ruthlesspotion",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 37 minutes ago 11 items 130",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 39 minutes ago 11 items 130",
       "trades": [
         {
-          "age": "37 minutes ago",
+          "age": "39 minutes ago",
           "quantity": 11,
           "sale_value": 130.0
         }
@@ -294,10 +294,10 @@
     {
       "item": "kingspopcorn",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 4 minutes ago 73 items 2,340",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 6 minutes ago 73 items 2,340",
       "trades": [
         {
-          "age": "4 minutes ago",
+          "age": "6 minutes ago",
           "quantity": 73,
           "sale_value": 2340.0
         }
@@ -309,10 +309,10 @@
     {
       "item": "nightmarevault",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 52 minutes ago 1 item 68,800",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 55 minutes ago 1 item 68,800",
       "trades": [
         {
-          "age": "52 minutes ago",
+          "age": "55 minutes ago",
           "quantity": 1,
           "sale_value": 68800.0
         }
@@ -339,10 +339,10 @@
     {
       "item": "guardianswarchest",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 12 minutes ago 2 items 48.00",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 14 minutes ago 2 items 48.00",
       "trades": [
         {
-          "age": "12 minutes ago",
+          "age": "14 minutes ago",
           "quantity": 2,
           "sale_value": 48.0
         }
