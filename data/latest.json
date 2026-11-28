@@ -1,9 +1,9 @@
 {
-  "retrieved_at": "2026-11-28T15:33:26.150615+00:00",
+  "retrieved_at": "2026-11-28T15:46:03.093487+00:00",
   "enj": {
-    "eur": 0.01689827,
-    "usd": 0.01849745,
-    "last_updated_at": 1795879993
+    "eur": 0.01686245,
+    "usd": 0.01845824,
+    "last_updated_at": 1795880754
   },
   "items": [
     {
@@ -24,10 +24,10 @@
     {
       "item": "arcanefragmentrare",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 20 minutes ago 3 items 15.50",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 33 minutes ago 3 items 15.50",
       "trades": [
         {
-          "age": "20 minutes ago",
+          "age": "33 minutes ago",
           "quantity": 3,
           "sale_value": 15.5
         }
@@ -39,10 +39,10 @@
     {
       "item": "arcanefragmentepic",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 1 hour ago 1 item 46.00",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 2 hours ago 1 item 46.00",
       "trades": [
         {
-          "age": "1 hour ago",
+          "age": "2 hours ago",
           "quantity": 1,
           "sale_value": 46.0
         }
@@ -69,10 +69,10 @@
     {
       "item": "enchantedislandscroll",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 22 minutes ago 1 item 5,350",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 34 minutes ago 1 item 5,350",
       "trades": [
         {
-          "age": "22 minutes ago",
+          "age": "34 minutes ago",
           "quantity": 1,
           "sale_value": 5350.0
         }
@@ -189,10 +189,10 @@
     {
       "item": "ruthlesspotion",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 22 minutes ago 11 items 130",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 35 minutes ago 11 items 130",
       "trades": [
         {
-          "age": "22 minutes ago",
+          "age": "35 minutes ago",
           "quantity": 11,
           "sale_value": 130.0
         }
@@ -249,10 +249,10 @@
     {
       "item": "drakkona",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 6 hours ago 1 item 680",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 7 hours ago 1 item 680",
       "trades": [
         {
-          "age": "6 hours ago",
+          "age": "7 hours ago",
           "quantity": 1,
           "sale_value": 680.0
         }
@@ -294,17 +294,17 @@
     {
       "item": "kingspopcorn",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 9 hours ago 2 items 2,200",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 2 minutes ago 73 items 2,340",
       "trades": [
         {
-          "age": "9 hours ago",
-          "quantity": 2,
-          "sale_value": 2200.0
+          "age": "2 minutes ago",
+          "quantity": 73,
+          "sale_value": 2340.0
         }
       ],
       "trade_count": 1,
-      "quantity": 2,
-      "average_unit_price": 2200.0
+      "quantity": 73,
+      "average_unit_price": 2340.0
     }
   ]
 }
