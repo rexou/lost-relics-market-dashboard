@@ -1,40 +1,100 @@
 {
-  "retrieved_at": "2026-11-28T14:44:50.704469+00:00",
+  "retrieved_at": "2026-11-28T14:46:37.629653+00:00",
   "enj": {
-    "eur": 0.01692322,
-    "usd": 0.01852476,
-    "last_updated_at": 1795877080
+    "eur": 0.01691698,
+    "usd": 0.01851793,
+    "last_updated_at": 1795877195
   },
   "items": [
     {
       "item": "arcanefragmentuncommon",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 1 hour ago 8 items 1.50"
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 1 hour ago 8 items 1.50",
+      "trades": [
+        {
+          "age": "1 hour ago",
+          "quantity": 8,
+          "sale_value": 1.5
+        }
+      ],
+      "trade_count": 1,
+      "quantity": 8,
+      "average_unit_price": 0.1875
     },
     {
       "item": "arcanefragmentrare",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 23 minutes ago 2 items 14.50"
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 25 minutes ago 2 items 14.50",
+      "trades": [
+        {
+          "age": "25 minutes ago",
+          "quantity": 2,
+          "sale_value": 14.5
+        }
+      ],
+      "trade_count": 1,
+      "quantity": 2,
+      "average_unit_price": 7.25
     },
     {
       "item": "arcanefragmentepic",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 1 hour ago 1 item 46.00"
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 1 hour ago 1 item 46.00",
+      "trades": [
+        {
+          "age": "1 hour ago",
+          "quantity": 1,
+          "sale_value": 46.0
+        }
+      ],
+      "trade_count": 1,
+      "quantity": 1,
+      "average_unit_price": 46.0
     },
     {
       "item": "luneribond",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 4 hours ago 1 item 99,000"
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 4 hours ago 1 item 99,000",
+      "trades": [
+        {
+          "age": "4 hours ago",
+          "quantity": 1,
+          "sale_value": 99000.0
+        }
+      ],
+      "trade_count": 1,
+      "quantity": 1,
+      "average_unit_price": 99000.0
     },
     {
       "item": "enchantedislandscroll",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 1 minute ago 1 item 5,350"
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 2 minutes ago 1 item 5,350",
+      "trades": [
+        {
+          "age": "2 minutes ago",
+          "quantity": 1,
+          "sale_value": 5350.0
+        }
+      ],
+      "trade_count": 1,
+      "quantity": 1,
+      "average_unit_price": 5350.0
     },
     {
       "item": "valortriadtranscendent",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 53 days ago 1 item 8,000.00"
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 53 days ago 1 item 8,000.00",
+      "trades": [
+        {
+          "age": "53 days ago",
+          "quantity": 1,
+          "sale_value": 8000.0
+        }
+      ],
+      "trade_count": 1,
+      "quantity": 1,
+      "average_unit_price": 8000.0
     }
   ]
 }
