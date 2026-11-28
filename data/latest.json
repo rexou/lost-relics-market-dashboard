@@ -1,9 +1,9 @@
 {
-  "retrieved_at": "2026-11-28T14:46:37.629653+00:00",
+  "retrieved_at": "2026-11-28T14:48:16.929820+00:00",
   "enj": {
-    "eur": 0.01691698,
-    "usd": 0.01851793,
-    "last_updated_at": 1795877195
+    "eur": 0.01690175,
+    "usd": 0.01850125,
+    "last_updated_at": 1795877288
   },
   "items": [
     {
@@ -19,22 +19,22 @@
       ],
       "trade_count": 1,
       "quantity": 8,
-      "average_unit_price": 0.1875
+      "average_unit_price": 1.5
     },
     {
       "item": "arcanefragmentrare",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 25 minutes ago 2 items 14.50",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 27 minutes ago 2 items 14.50",
       "trades": [
         {
-          "age": "25 minutes ago",
+          "age": "27 minutes ago",
           "quantity": 2,
           "sale_value": 14.5
         }
       ],
       "trade_count": 1,
       "quantity": 2,
-      "average_unit_price": 7.25
+      "average_unit_price": 14.5
     },
     {
       "item": "arcanefragmentepic",
@@ -69,10 +69,10 @@
     {
       "item": "enchantedislandscroll",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 2 minutes ago 1 item 5,350",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 3 minutes ago 1 item 5,350",
       "trades": [
         {
-          "age": "2 minutes ago",
+          "age": "3 minutes ago",
           "quantity": 1,
           "sale_value": 5350.0
         }
