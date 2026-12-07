@@ -25,9 +25,9 @@ function runSummary(preset){
  const m=/^(DN|DH)(\d+)/.exec(preset);$('runsummary').hidden=!m;if(!m)return;
  const dn=m[1]==='DN',n=Number(m[2]),offset=dn?0:3,counts={},types=['Sentinel','Magistrate','Oathbearer','Reclaimer','Extractor','Paragon'],xp=[200,300,500,700,1000,1500,2023,2545],guards=[1,1,2,2,3,3,3,4,4,4];let guardians=0,breach=0,unknown=false;
  for(let i=1;i<=n;i++){const floor=i+offset,k=types[Math.min(floor-1,5)],count=dn?3:5;counts[k]=(counts[k]??0)+count;guardians+=guards[floor-1]??0;if(xp[floor-1]==null)unknown=true;else breach+=count*xp[floor-1]*2;}
- const fmt=n=>n.toLocaleString('en-US');const lines=[['Custodians',fmt(Object.values(counts).reduce((a,b)=>a+b,0))],...Object.entries(counts),['Guardians',fmt(guardians)],['Combat XP',fmt(dn?Math.min(n,4)*10000+Math.max(0,n-4)*15000:10000+Math.max(0,n-1)*15000)],['Breach XP',unknown?'At least '+fmt(breach)+' (later floor XP unknown)':fmt(breach)]];
+ const combat=dn?Math.min(n,4)*10000+Math.max(0,n-4)*15000:10000+Math.max(0,n-1)*15000;const fmt=n=>n.toLocaleString('en-US');const lines=[['Custodians',fmt(Object.values(counts).reduce((a,b)=>a+b,0))],...Object.entries(counts),['Guardians',fmt(guardians)],['Combat XP',fmt(combat)],['Breach XP',unknown?'At least '+fmt(breach)+' (later floor XP unknown)':fmt(breach)],['Prestige XP (Breach 70+)',unknown?'At least '+fmt(combat+breach)+' (later floor XP unknown)':fmt(combat+breach)]];
  const el=$('runmetrics');el.replaceChildren();const table=document.createElement('table'),body=document.createElement('tbody');table.append(body);for(const [k,v] of lines)row(body,[k,String(v)]);el.append(table);
- $('runmetricnote').textContent='Full clear; Breach level 60+, no elixir or tomes. DH Breach XP assumes equivalent DN floor scaling. DN Combat XP: 10,000 per floor for DN1–4, then 15,000 per floor. DH Combat XP: 10,000 for DH1, then 15,000 per floor.';
+ $('runmetricnote').textContent='Full clear; Breach level 60+, no elixir or tomes. At Breach 70+, Combat and Breach XP both contribute to Prestige. DH Breach XP assumes equivalent DN floor scaling. DN Combat XP: 10,000 per floor for DN1–4, then 15,000 per floor. DH Combat XP: 10,000 for DH1, then 15,000 per floor.';
 }
 function loadout(reset=false){
  const preset=$('preset').value,q=amounts[preset]??(amounts[preset]={});runSummary(preset);
