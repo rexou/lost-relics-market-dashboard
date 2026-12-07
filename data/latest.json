@@ -1,28 +1,28 @@
 {
-  "retrieved_at": "2026-12-07T12:50:33.987542+00:00",
+  "retrieved_at": "2026-12-07T14:51:28.901185+00:00",
   "enj": {
-    "eur": 0.01447603,
-    "usd": 0.0157346,
-    "last_updated_at": 1796647821
+    "eur": 0.01441237,
+    "usd": 0.01565391,
+    "last_updated_at": 1796655076
   },
   "items": [
     {
       "item": "arcanefragmentuncommon",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 1 hour ago 1 items 1.25 5 hours ago 13 items 1.25 5 hours ago 27 items 1.25",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 3 hours ago 1 items 1.25 7 hours ago 13 items 1.25 7 hours ago 27 items 1.25",
       "trades": [
         {
-          "age": "1 hour ago",
+          "age": "3 hours ago",
           "quantity": 1,
           "sale_value": 1.25
         },
         {
-          "age": "5 hours ago",
+          "age": "7 hours ago",
           "quantity": 13,
           "sale_value": 1.25
         },
         {
-          "age": "5 hours ago",
+          "age": "7 hours ago",
           "quantity": 27,
           "sale_value": 1.25
         }
@@ -34,45 +34,45 @@
     {
       "item": "arcanefragmentrare",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 22 minutes ago 7 items 14.65 23 minutes ago 3 items 14.6 23 minutes ago 4 items 14.6",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 1 hour ago 7 items 14.7 1 hour ago 2 items 14.65 1 hour ago 3 items 14.65",
       "trades": [
         {
-          "age": "22 minutes ago",
+          "age": "1 hour ago",
           "quantity": 7,
+          "sale_value": 14.7
+        },
+        {
+          "age": "1 hour ago",
+          "quantity": 2,
           "sale_value": 14.65
         },
         {
-          "age": "23 minutes ago",
+          "age": "1 hour ago",
           "quantity": 3,
-          "sale_value": 14.6
-        },
-        {
-          "age": "23 minutes ago",
-          "quantity": 4,
-          "sale_value": 14.6
+          "sale_value": 14.65
         }
       ],
       "trade_count": 3,
-      "quantity": 14,
-      "average_unit_price": 14.625
+      "quantity": 12,
+      "average_unit_price": 14.679166666666667
     },
     {
       "item": "arcanefragmentepic",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 1 hour ago 2 items 47.0 2 hours ago 2 items 47.0 2 hours ago 2 items 46.9",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 3 hours ago 2 items 47.0 4 hours ago 2 items 47.0 4 hours ago 2 items 46.9",
       "trades": [
         {
-          "age": "1 hour ago",
+          "age": "3 hours ago",
           "quantity": 2,
           "sale_value": 47.0
         },
         {
-          "age": "2 hours ago",
+          "age": "4 hours ago",
           "quantity": 2,
           "sale_value": 47.0
         },
         {
-          "age": "2 hours ago",
+          "age": "4 hours ago",
           "quantity": 2,
           "sale_value": 46.9
         }
@@ -84,51 +84,51 @@
     {
       "item": "luneribond",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 1 hour ago 1 items 130000.0 7 hours ago 1 items 130000.0 11 hours ago 2 items 130000.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 31 minutes ago 1 items 101500.0 38 minutes ago 1 items 128500.0 51 minutes ago 1 items 128500.0",
       "trades": [
         {
-          "age": "1 hour ago",
+          "age": "31 minutes ago",
           "quantity": 1,
-          "sale_value": 130000.0
+          "sale_value": 101500.0
         },
         {
-          "age": "7 hours ago",
+          "age": "38 minutes ago",
           "quantity": 1,
-          "sale_value": 130000.0
+          "sale_value": 128500.0
         },
         {
-          "age": "11 hours ago",
-          "quantity": 2,
-          "sale_value": 130000.0
+          "age": "51 minutes ago",
+          "quantity": 1,
+          "sale_value": 128500.0
         }
       ],
       "trade_count": 3,
-      "quantity": 4,
-      "average_unit_price": 130000.0
+      "quantity": 3,
+      "average_unit_price": 119500.0
     },
     {
       "item": "enchantedislandscroll",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 1 hour ago 2 items 5050.0 2 hours ago 6 items 5050.0 3 hours ago 10 items 5050.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 1 minute ago 1 items 5050.0 39 minutes ago 10 items 5050.0 48 minutes ago 1 items 5050.0",
       "trades": [
         {
-          "age": "1 hour ago",
-          "quantity": 2,
+          "age": "1 minute ago",
+          "quantity": 1,
           "sale_value": 5050.0
         },
         {
-          "age": "2 hours ago",
-          "quantity": 6,
-          "sale_value": 5050.0
-        },
-        {
-          "age": "3 hours ago",
+          "age": "39 minutes ago",
           "quantity": 10,
+          "sale_value": 5050.0
+        },
+        {
+          "age": "48 minutes ago",
+          "quantity": 1,
           "sale_value": 5050.0
         }
       ],
       "trade_count": 3,
-      "quantity": 18,
+      "quantity": 12,
       "average_unit_price": 5050.0
     },
     {
@@ -154,20 +154,20 @@
     {
       "item": "discreetmeleepotion",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 10 hours ago 100 items 200.0 15 hours ago 2 items 70.0 18 hours ago 20 items 200.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 12 hours ago 100 items 200.0 17 hours ago 2 items 70.0 20 hours ago 20 items 200.0",
       "trades": [
         {
-          "age": "10 hours ago",
+          "age": "12 hours ago",
           "quantity": 100,
           "sale_value": 200.0
         },
         {
-          "age": "15 hours ago",
+          "age": "17 hours ago",
           "quantity": 2,
           "sale_value": 70.0
         },
         {
-          "age": "18 hours ago",
+          "age": "20 hours ago",
           "quantity": 20,
           "sale_value": 200.0
         }
@@ -179,20 +179,20 @@
     {
       "item": "enhancedmeleepotion",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 9 hours ago 1 items 175.0 10 hours ago 100 items 300.0 10 hours ago 1 items 300.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 11 hours ago 1 items 175.0 12 hours ago 100 items 300.0 12 hours ago 1 items 300.0",
       "trades": [
         {
-          "age": "9 hours ago",
+          "age": "11 hours ago",
           "quantity": 1,
           "sale_value": 175.0
         },
         {
-          "age": "10 hours ago",
+          "age": "12 hours ago",
           "quantity": 100,
           "sale_value": 300.0
         },
         {
-          "age": "10 hours ago",
+          "age": "12 hours ago",
           "quantity": 1,
           "sale_value": 300.0
         }
@@ -204,15 +204,15 @@
     {
       "item": "elitemeleepotion",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 13 hours ago 2 items 1000.0 22 hours ago 1 items 760.0 1 days ago 4 items 1000.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 15 hours ago 2 items 1000.0 1 days ago 1 items 760.0 1 days ago 4 items 1000.0",
       "trades": [
         {
-          "age": "13 hours ago",
+          "age": "15 hours ago",
           "quantity": 2,
           "sale_value": 1000.0
         },
         {
-          "age": "22 hours ago",
+          "age": "1 days ago",
           "quantity": 1,
           "sale_value": 760.0
         },
@@ -229,20 +229,20 @@
     {
       "item": "bloodrageelixir",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 7 hours ago 2 items 3600.0 7 hours ago 2 items 3600.0 7 hours ago 17 items 3600.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 9 hours ago 2 items 3600.0 9 hours ago 2 items 3600.0 9 hours ago 17 items 3600.0",
       "trades": [
         {
-          "age": "7 hours ago",
+          "age": "9 hours ago",
           "quantity": 2,
           "sale_value": 3600.0
         },
         {
-          "age": "7 hours ago",
+          "age": "9 hours ago",
           "quantity": 2,
           "sale_value": 3600.0
         },
         {
-          "age": "7 hours ago",
+          "age": "9 hours ago",
           "quantity": 17,
           "sale_value": 3600.0
         }
@@ -254,20 +254,20 @@
     {
       "item": "lethaladrenalinepotion",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 10 hours ago 5 items 500.0 10 hours ago 20 items 500.0 10 hours ago 32 items 470.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 12 hours ago 5 items 500.0 12 hours ago 20 items 500.0 12 hours ago 32 items 470.0",
       "trades": [
         {
-          "age": "10 hours ago",
+          "age": "12 hours ago",
           "quantity": 5,
           "sale_value": 500.0
         },
         {
-          "age": "10 hours ago",
+          "age": "12 hours ago",
           "quantity": 20,
           "sale_value": 500.0
         },
         {
-          "age": "10 hours ago",
+          "age": "12 hours ago",
           "quantity": 32,
           "sale_value": 470.0
         }
@@ -279,20 +279,20 @@
     {
       "item": "precisionspeakpotion",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 14 hours ago 1 items 3270.0 14 hours ago 1 items 3280.0 19 hours ago 4 items 4170.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 16 hours ago 1 items 3270.0 16 hours ago 1 items 3280.0 21 hours ago 4 items 4170.0",
       "trades": [
         {
-          "age": "14 hours ago",
+          "age": "16 hours ago",
           "quantity": 1,
           "sale_value": 3270.0
         },
         {
-          "age": "14 hours ago",
+          "age": "16 hours ago",
           "quantity": 1,
           "sale_value": 3280.0
         },
         {
-          "age": "19 hours ago",
+          "age": "21 hours ago",
           "quantity": 4,
           "sale_value": 4170.0
         }
@@ -304,70 +304,70 @@
     {
       "item": "ruthlesspotion",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 5 hours ago 20 items 110.0 17 hours ago 20 items 115.0 23 hours ago 1 items 75.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 44 minutes ago 200 items 115.0 44 minutes ago 30 items 110.0 7 hours ago 20 items 110.0",
       "trades": [
         {
-          "age": "5 hours ago",
-          "quantity": 20,
-          "sale_value": 110.0
-        },
-        {
-          "age": "17 hours ago",
-          "quantity": 20,
+          "age": "44 minutes ago",
+          "quantity": 200,
           "sale_value": 115.0
         },
         {
-          "age": "23 hours ago",
-          "quantity": 1,
-          "sale_value": 75.0
+          "age": "44 minutes ago",
+          "quantity": 30,
+          "sale_value": 110.0
+        },
+        {
+          "age": "7 hours ago",
+          "quantity": 20,
+          "sale_value": 110.0
         }
       ],
       "trade_count": 3,
-      "quantity": 41,
-      "average_unit_price": 111.58536585365853
+      "quantity": 250,
+      "average_unit_price": 114.0
     },
     {
       "item": "transluminationpotion",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 2 hours ago 36 items 350.0 2 hours ago 27 items 340.0 1 days ago 70 items 300.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 1 hour ago 10 items 390.0 4 hours ago 36 items 350.0 4 hours ago 27 items 340.0",
       "trades": [
         {
-          "age": "2 hours ago",
+          "age": "1 hour ago",
+          "quantity": 10,
+          "sale_value": 390.0
+        },
+        {
+          "age": "4 hours ago",
           "quantity": 36,
           "sale_value": 350.0
         },
         {
-          "age": "2 hours ago",
+          "age": "4 hours ago",
           "quantity": 27,
           "sale_value": 340.0
-        },
-        {
-          "age": "1 days ago",
-          "quantity": 70,
-          "sale_value": 300.0
         }
       ],
       "trade_count": 3,
-      "quantity": 133,
-      "average_unit_price": 321.65413533834584
+      "quantity": 73,
+      "average_unit_price": 351.7808219178082
     },
     {
       "item": "dracojuice",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 4 hours ago 1 items 400.0 10 hours ago 30 items 400.0 10 hours ago 71 items 390.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 6 hours ago 1 items 400.0 12 hours ago 30 items 400.0 12 hours ago 71 items 390.0",
       "trades": [
         {
-          "age": "4 hours ago",
+          "age": "6 hours ago",
           "quantity": 1,
           "sale_value": 400.0
         },
         {
-          "age": "10 hours ago",
+          "age": "12 hours ago",
           "quantity": 30,
           "sale_value": 400.0
         },
         {
-          "age": "10 hours ago",
+          "age": "12 hours ago",
           "quantity": 71,
           "sale_value": 390.0
         }
@@ -379,45 +379,45 @@
     {
       "item": "guardiansdemisebrew",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 30 minutes ago 1 items 630.0 2 hours ago 20 items 630.0 7 hours ago 2 items 630.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 40 minutes ago 1 items 630.0 2 hours ago 1 items 630.0 4 hours ago 20 items 630.0",
       "trades": [
         {
-          "age": "30 minutes ago",
+          "age": "40 minutes ago",
           "quantity": 1,
           "sale_value": 630.0
         },
         {
           "age": "2 hours ago",
-          "quantity": 20,
+          "quantity": 1,
           "sale_value": 630.0
         },
         {
-          "age": "7 hours ago",
-          "quantity": 2,
+          "age": "4 hours ago",
+          "quantity": 20,
           "sale_value": 630.0
         }
       ],
       "trade_count": 3,
-      "quantity": 23,
+      "quantity": 22,
       "average_unit_price": 630.0
     },
     {
       "item": "drakkona",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 9 hours ago 1 items 600.0 12 hours ago 1 items 600.0 12 hours ago 1 items 600.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 11 hours ago 1 items 600.0 14 hours ago 1 items 600.0 14 hours ago 1 items 600.0",
       "trades": [
         {
-          "age": "9 hours ago",
+          "age": "11 hours ago",
           "quantity": 1,
           "sale_value": 600.0
         },
         {
-          "age": "12 hours ago",
+          "age": "14 hours ago",
           "quantity": 1,
           "sale_value": 600.0
         },
         {
-          "age": "12 hours ago",
+          "age": "14 hours ago",
           "quantity": 1,
           "sale_value": 600.0
         }
@@ -479,10 +479,10 @@
     {
       "item": "kingspopcorn",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 4 hours ago 1 items 3780.0 1 days ago 20 items 3800.0 2 days ago 1 items 3820.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 6 hours ago 1 items 3780.0 1 days ago 20 items 3800.0 2 days ago 1 items 3820.0",
       "trades": [
         {
-          "age": "4 hours ago",
+          "age": "6 hours ago",
           "quantity": 1,
           "sale_value": 3780.0
         },
@@ -504,20 +504,20 @@
     {
       "item": "nightmarevault",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 2 hours ago 1 items 65100.0 8 hours ago 1 items 65100.0 8 hours ago 1 items 65100.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 4 hours ago 1 items 65100.0 10 hours ago 1 items 65100.0 10 hours ago 1 items 65100.0",
       "trades": [
         {
-          "age": "2 hours ago",
+          "age": "4 hours ago",
           "quantity": 1,
           "sale_value": 65100.0
         },
         {
-          "age": "8 hours ago",
+          "age": "10 hours ago",
           "quantity": 1,
           "sale_value": 65100.0
         },
         {
-          "age": "8 hours ago",
+          "age": "10 hours ago",
           "quantity": 1,
           "sale_value": 65100.0
         }
@@ -529,20 +529,20 @@
     {
       "item": "frostfallvault",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 4 hours ago 1 items 312800.0 9 hours ago 4 items 346500.0 10 hours ago 1 items 346500.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 6 hours ago 1 items 312800.0 11 hours ago 4 items 346500.0 12 hours ago 1 items 346500.0",
       "trades": [
         {
-          "age": "4 hours ago",
+          "age": "6 hours ago",
           "quantity": 1,
           "sale_value": 312800.0
         },
         {
-          "age": "9 hours ago",
+          "age": "11 hours ago",
           "quantity": 4,
           "sale_value": 346500.0
         },
         {
-          "age": "10 hours ago",
+          "age": "12 hours ago",
           "quantity": 1,
           "sale_value": 346500.0
         }
@@ -554,20 +554,20 @@
     {
       "item": "guardianswarchest",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 6 hours ago 1 items 54.7 6 hours ago 8 items 54.5 6 hours ago 1 items 54.5",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 8 hours ago 1 items 54.7 8 hours ago 8 items 54.5 8 hours ago 1 items 54.5",
       "trades": [
         {
-          "age": "6 hours ago",
+          "age": "8 hours ago",
           "quantity": 1,
           "sale_value": 54.7
         },
         {
-          "age": "6 hours ago",
+          "age": "8 hours ago",
           "quantity": 8,
           "sale_value": 54.5
         },
         {
-          "age": "6 hours ago",
+          "age": "8 hours ago",
           "quantity": 1,
           "sale_value": 54.5
         }
@@ -579,10 +579,10 @@
     {
       "item": "guardianssigil",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 18 hours ago 1 items 460.0 1 days ago 1 items 434.0 1 days ago 1 items 450.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 20 hours ago 1 items 460.0 1 days ago 1 items 434.0 1 days ago 1 items 450.0",
       "trades": [
         {
-          "age": "18 hours ago",
+          "age": "20 hours ago",
           "quantity": 1,
           "sale_value": 460.0
         },
