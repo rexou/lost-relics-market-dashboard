@@ -16,7 +16,119 @@
     "kingspopcorn": "King's Popcorn"
   },
   "presets": {
-    "DN7": {
+    "DN1 — No consumables": {
+      "discreetmeleepotion": 0,
+      "enhancedmeleepotion": 0,
+      "elitemeleepotion": 0,
+      "bloodrageelixir": 0,
+      "lethaladrenalinepotion": 0,
+      "precisionspeakpotion": 0,
+      "ruthlesspotion": 0,
+      "transluminationpotion": 0,
+      "dracojuice": 0,
+      "guardiansdemisebrew": 0,
+      "drakkona": 0,
+      "bastionbrew": 0,
+      "mandatefracture": 0,
+      "kingspopcorn": 0
+    },
+    "DN2 — No consumables": {
+      "discreetmeleepotion": 0,
+      "enhancedmeleepotion": 0,
+      "elitemeleepotion": 0,
+      "bloodrageelixir": 0,
+      "lethaladrenalinepotion": 0,
+      "precisionspeakpotion": 0,
+      "ruthlesspotion": 0,
+      "transluminationpotion": 0,
+      "dracojuice": 0,
+      "guardiansdemisebrew": 0,
+      "drakkona": 0,
+      "bastionbrew": 0,
+      "mandatefracture": 0,
+      "kingspopcorn": 0
+    },
+    "DN3 — No consumables": {
+      "discreetmeleepotion": 0,
+      "enhancedmeleepotion": 0,
+      "elitemeleepotion": 0,
+      "bloodrageelixir": 0,
+      "lethaladrenalinepotion": 0,
+      "precisionspeakpotion": 0,
+      "ruthlesspotion": 0,
+      "transluminationpotion": 0,
+      "dracojuice": 0,
+      "guardiansdemisebrew": 0,
+      "drakkona": 0,
+      "bastionbrew": 0,
+      "mandatefracture": 0,
+      "kingspopcorn": 0
+    },
+    "DN4 — No consumables": {
+      "discreetmeleepotion": 0,
+      "enhancedmeleepotion": 0,
+      "elitemeleepotion": 0,
+      "bloodrageelixir": 0,
+      "lethaladrenalinepotion": 0,
+      "precisionspeakpotion": 0,
+      "ruthlesspotion": 0,
+      "transluminationpotion": 0,
+      "dracojuice": 0,
+      "guardiansdemisebrew": 0,
+      "drakkona": 0,
+      "bastionbrew": 0,
+      "mandatefracture": 0,
+      "kingspopcorn": 0
+    },
+    "DN5 — No consumables": {
+      "discreetmeleepotion": 0,
+      "enhancedmeleepotion": 0,
+      "elitemeleepotion": 0,
+      "bloodrageelixir": 0,
+      "lethaladrenalinepotion": 0,
+      "precisionspeakpotion": 0,
+      "ruthlesspotion": 0,
+      "transluminationpotion": 0,
+      "dracojuice": 0,
+      "guardiansdemisebrew": 0,
+      "drakkona": 0,
+      "bastionbrew": 0,
+      "mandatefracture": 0,
+      "kingspopcorn": 0
+    },
+    "DN6 — No consumables": {
+      "discreetmeleepotion": 0,
+      "enhancedmeleepotion": 0,
+      "elitemeleepotion": 0,
+      "bloodrageelixir": 0,
+      "lethaladrenalinepotion": 0,
+      "precisionspeakpotion": 0,
+      "ruthlesspotion": 0,
+      "transluminationpotion": 0,
+      "dracojuice": 0,
+      "guardiansdemisebrew": 0,
+      "drakkona": 0,
+      "bastionbrew": 0,
+      "mandatefracture": 0,
+      "kingspopcorn": 0
+    },
+    "DN7 — No consumables": {
+      "discreetmeleepotion": 0,
+      "enhancedmeleepotion": 0,
+      "elitemeleepotion": 0,
+      "bloodrageelixir": 0,
+      "lethaladrenalinepotion": 0,
+      "precisionspeakpotion": 0,
+      "ruthlesspotion": 0,
+      "transluminationpotion": 0,
+      "dracojuice": 0,
+      "guardiansdemisebrew": 0,
+      "drakkona": 0,
+      "bastionbrew": 0,
+      "mandatefracture": 0,
+      "kingspopcorn": 0
+    },
+    "DN7 — Full melee potions": {
       "discreetmeleepotion": 1,
       "enhancedmeleepotion": 1,
       "elitemeleepotion": 1,
@@ -32,7 +144,7 @@
       "mandatefracture": 0,
       "kingspopcorn": 0
     },
-    "DN8": {
+    "DN8 — Full melee potions": {
       "discreetmeleepotion": 1,
       "enhancedmeleepotion": 1,
       "elitemeleepotion": 1,
@@ -48,7 +160,7 @@
       "mandatefracture": 0,
       "kingspopcorn": 0
     },
-    "DN9": {
+    "DN9 — Full melee potions": {
       "discreetmeleepotion": 1,
       "enhancedmeleepotion": 1,
       "elitemeleepotion": 1,
@@ -96,5 +208,14 @@
       "mandatefracture": 1,
       "kingspopcorn": 2
     }
+  },
+  "notes": {
+    "DN1 — No consumables": "Bring HP and energy fish for safety only. No planned consumption; emergency fish use is excluded from the estimated cost.",
+    "DN2 — No consumables": "Bring HP and energy fish for safety only. No planned consumption; emergency fish use is excluded from the estimated cost.",
+    "DN3 — No consumables": "Bring HP and energy fish for safety only. No planned consumption; emergency fish use is excluded from the estimated cost.",
+    "DN4 — No consumables": "Bring HP and energy fish for safety only. No planned consumption; emergency fish use is excluded from the estimated cost.",
+    "DN5 — No consumables": "Bring HP and energy fish for safety only. No planned consumption; emergency fish use is excluded from the estimated cost.",
+    "DN6 — No consumables": "Bring HP and energy fish for safety only. No planned consumption; emergency fish use is excluded from the estimated cost.",
+    "DN7 — No consumables": "Bring HP and energy fish for safety only. No planned consumption; emergency fish use is excluded from the estimated cost."
   }
 }
