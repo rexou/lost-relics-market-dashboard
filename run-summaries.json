@@ -1,0 +1,214 @@
+{
+  "breach": {
+    "doubleXpFromLevel": 60,
+    "xpMultiplier": 2,
+    "prestigeFromLevel": 70
+  },
+  "dnNoConsumables": {
+    "earlyFloorMultiplier": 1.5,
+    "earlyFloorCount": 4,
+    "laterFloorMultiplier": 2
+  },
+  "modes": {
+    "DN": [
+      {
+        "floor": 1,
+        "custodianType": "Sentinel",
+        "custodianCount": 3,
+        "breachXpPerCustodian": 200,
+        "guardians": 1,
+        "combatXp": 10000,
+        "runtimeMinutes": [
+          2,
+          2
+        ]
+      },
+      {
+        "floor": 2,
+        "custodianType": "Magistrate",
+        "custodianCount": 3,
+        "breachXpPerCustodian": 300,
+        "guardians": 1,
+        "combatXp": 10000,
+        "runtimeMinutes": [
+          2,
+          2
+        ]
+      },
+      {
+        "floor": 3,
+        "custodianType": "Oathbearer",
+        "custodianCount": 3,
+        "breachXpPerCustodian": 500,
+        "guardians": 2,
+        "combatXp": 10000,
+        "runtimeMinutes": [
+          3,
+          3
+        ]
+      },
+      {
+        "floor": 4,
+        "custodianType": "Reclaimer",
+        "custodianCount": 3,
+        "breachXpPerCustodian": 700,
+        "guardians": 2,
+        "combatXp": 10000,
+        "runtimeMinutes": [
+          4,
+          4
+        ]
+      },
+      {
+        "floor": 5,
+        "custodianType": "Extractor",
+        "custodianCount": 3,
+        "breachXpPerCustodian": 1000,
+        "guardians": 3,
+        "combatXp": 15000,
+        "runtimeMinutes": [
+          4,
+          4
+        ]
+      },
+      {
+        "floor": 6,
+        "custodianType": "Paragon",
+        "custodianCount": 3,
+        "breachXpPerCustodian": 1500,
+        "guardians": 3,
+        "combatXp": 15000,
+        "runtimeMinutes": [
+          5,
+          5
+        ]
+      },
+      {
+        "floor": 7,
+        "custodianType": "Paragon",
+        "custodianCount": 3,
+        "breachXpPerCustodian": 2023,
+        "guardians": 3,
+        "combatXp": 15000,
+        "runtimeMinutes": [
+          5,
+          5
+        ]
+      },
+      {
+        "floor": 8,
+        "custodianType": "Paragon",
+        "custodianCount": 3,
+        "breachXpPerCustodian": 2545,
+        "guardians": 4,
+        "combatXp": 15000,
+        "runtimeMinutes": [
+          6,
+          6
+        ]
+      },
+      {
+        "floor": 9,
+        "custodianType": "Paragon",
+        "custodianCount": 3,
+        "breachXpPerCustodian": null,
+        "guardians": 4,
+        "combatXp": 15000,
+        "runtimeMinutes": null
+      },
+      {
+        "floor": 10,
+        "custodianType": "Random",
+        "custodianCount": 8,
+        "breachXpPerCustodian": null,
+        "guardians": 4,
+        "combatXp": 15000,
+        "runtimeMinutes": null
+      }
+    ],
+    "DH": [
+      {
+        "floor": 1,
+        "custodianType": "Reclaimer",
+        "custodianCount": 5,
+        "breachXpPerCustodian": 700,
+        "guardians": 2,
+        "combatXp": 10000,
+        "runtimeMinutes": [
+          3,
+          3
+        ]
+      },
+      {
+        "floor": 2,
+        "custodianType": "Extractor",
+        "custodianCount": 5,
+        "breachXpPerCustodian": 1000,
+        "guardians": 3,
+        "combatXp": 15000,
+        "runtimeMinutes": [
+          5,
+          5
+        ]
+      },
+      {
+        "floor": 3,
+        "custodianType": "Paragon",
+        "custodianCount": 5,
+        "breachXpPerCustodian": 1500,
+        "guardians": 3,
+        "combatXp": 15000,
+        "runtimeMinutes": [
+          6,
+          6
+        ]
+      },
+      {
+        "floor": 4,
+        "custodianType": "Paragon",
+        "custodianCount": 5,
+        "breachXpPerCustodian": 2023,
+        "guardians": 3,
+        "combatXp": 15000,
+        "runtimeMinutes": [
+          7,
+          7
+        ]
+      },
+      {
+        "floor": 5,
+        "custodianType": "Paragon",
+        "custodianCount": 5,
+        "breachXpPerCustodian": 2545,
+        "guardians": 4,
+        "combatXp": 15000,
+        "runtimeMinutes": [
+          7,
+          8
+        ]
+      },
+      {
+        "floor": 6,
+        "custodianType": "Paragon",
+        "custodianCount": 5,
+        "breachXpPerCustodian": null,
+        "guardians": 4,
+        "combatXp": 15000,
+        "runtimeMinutes": [
+          8,
+          12
+        ]
+      },
+      {
+        "floor": 7,
+        "custodianType": "Random",
+        "custodianCount": 10,
+        "breachXpPerCustodian": null,
+        "guardians": 4,
+        "combatXp": 15000,
+        "runtimeMinutes": null
+      }
+    ]
+  },
+  "notes": "Full clear; Breach level 60+, no elixir or tomes. At Breach 70+, Combat and Breach XP both contribute to Prestige. DH Breach XP assumes equivalent DN floor scaling. Runtime sums individual floors; DN no-consumables estimates use ×1.5 on floors 1–4 and ×2 thereafter. Loading time excluded."
+}
