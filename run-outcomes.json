@@ -1,0 +1,25 @@
+{
+  "rewards": [
+    {
+      "item": "christmaspresent",
+      "source": "floor",
+      "chance": 1,
+      "quantity": 1,
+      "currency": "gold"
+    },
+    {
+      "item": "nightmarevault",
+      "source": "Paragon",
+      "chance": 0.01,
+      "quantity": 1,
+      "currency": "gold"
+    },
+    {
+      "item": "guardianswarchest",
+      "source": "guardian",
+      "chance": 0.01,
+      "quantity": 1,
+      "currency": "ENJ"
+    }
+  ]
+}
