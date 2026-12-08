@@ -43,9 +43,10 @@
       "uncommonFragments": 1.5
     },
     "DH": {
-      "luneri": 25,
-      "luneriPerBond": 100,
+      "keysPerCraft": 4,
+      "rareFragments": 10,
       "royalSapphires": 1,
+      "usdSpentPerSapphire": 1,
       "royalSapphireGold": null
     }
   }
