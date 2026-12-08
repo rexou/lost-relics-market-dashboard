@@ -21,5 +21,21 @@
       "quantity": 1,
       "currency": "ENJ"
     }
-  ]
+  ],
+  "repeatableQuest": {
+    "item": "nightmarevault",
+    "pointsPerReward": 30,
+    "quantity": 1,
+    "currency": "gold",
+    "points": {
+      "DN": {
+        "firstFloor": 1,
+        "additionalFloor": 1
+      },
+      "DH": {
+        "firstFloor": 4,
+        "additionalFloor": 1
+      }
+    }
+  }
 }
