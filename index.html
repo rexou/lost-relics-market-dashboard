@@ -39,9 +39,9 @@ function runSummary(preset){
  else lines.push(['Prestige XP/hour (Breach 70+)','Unavailable: missing floor runtime']);
  const el=$('runmetrics');el.replaceChildren();const table=document.createElement('table'),body=document.createElement('tbody');table.append(body);for(const [k,v] of lines)row(body,[k,String(v)]);el.append(table);
  $('runmetricnote').textContent=runData.notes;
- renderOutcome(floors,counts,guardians);
+ renderOutcome(floors,counts,guardians,m[1]);
 }
-function renderOutcome(floors,counts,guardians){
+function renderOutcome(floors,counts,guardians,mode){
  $('runoutcome').hidden=false;
  const body=$('outcomerows');body.replaceChildren();$('outcometotal').textContent='';
  if(!outcomeData){$('outcomenote').textContent='Outcome configuration unavailable';return;}
@@ -54,8 +54,16 @@ function renderOutcome(floors,counts,guardians){
   if(value===null)missing=true;else totals[reward.currency]=(totals[reward.currency]??0)+value;
   row(body,[itemLink(reward.item),String(count),fmt(p*100)+'%',fmt(expected),fmt(atLeast*100)+'%',value===null?'Unavailable':fmt(value)+' '+reward.currency]);
  }
+ const quest=outcomeData.repeatableQuest;
+ if(quest&&quest.points[mode]){
+  const rule=quest.points[mode],points=floors.length?rule.firstFloor+(floors.length-1)*rule.additionalFloor:0;
+  const expected=points/quest.pointsPerReward*quest.quantity;
+  const t=trade(snapshot?.items?.find(i=>i.item===quest.item)),value=t?expected*Number(t.price):expected===0?0:null;
+  if(value===null)missing=true;else totals[quest.currency]=(totals[quest.currency]??0)+value;
+  row(body,[itemLink(quest.item),points+' / '+quest.pointsPerReward+' quest points','Progress',fmt(expected),'Depends on current points',value===null?'Unavailable':fmt(value)+' '+quest.currency]);
+ }
  $('outcometotal').textContent='Expected gross reward value'+(missing?' (partial)':'')+': '+fmt(totals.gold)+' gold + '+fmt(totals.ENJ)+' ENJ';
- $('outcomenote').textContent='Full clear; independent drop rolls assumed. Random Custodians excluded from Paragon estimates. Values use current market snapshot; excludes other loot, quest vaults and costs.';
+ $('outcomenote').textContent='Full clear; independent drop rolls assumed. Random Custodians excluded from Paragon estimates. Values use current market snapshot; includes prorated repeatable quest rewards (actual redemption depends on starting points); excludes other loot and costs.';
 }
 function loadout(reset=false){
  const preset=$('preset').value,q=amounts[preset]??(amounts[preset]={});runSummary(preset);
