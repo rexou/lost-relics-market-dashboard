@@ -37,5 +37,16 @@
         "additionalFloor": 1
       }
     }
+  },
+  "entryCosts": {
+    "DN": {
+      "uncommonFragments": 1.5
+    },
+    "DH": {
+      "luneri": 25,
+      "luneriPerBond": 100,
+      "royalSapphires": 1,
+      "royalSapphireGold": null
+    }
   }
 }
