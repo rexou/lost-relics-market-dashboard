@@ -1,0 +1,205 @@
+[
+  {
+    "name": "Elkin Grass",
+    "item": "elkingrass",
+    "rarity": "Common",
+    "cost": 2,
+    "quantity": 1
+  },
+  {
+    "name": "Quail Eggs",
+    "item": "quaileggs",
+    "rarity": "Common",
+    "cost": 2,
+    "quantity": 1
+  },
+  {
+    "name": "Raw Bron Trout",
+    "item": "rawbrontrout",
+    "rarity": "Common",
+    "cost": 2,
+    "quantity": 1
+  },
+  {
+    "name": "Raw Harnvas Hopper",
+    "item": "rawharnvashopper",
+    "rarity": "Common",
+    "cost": 2,
+    "quantity": 1
+  },
+  {
+    "name": "Zesty Forafruit",
+    "item": "zestyforafruit",
+    "rarity": "Common",
+    "cost": 2,
+    "quantity": 1
+  },
+  {
+    "name": "Raw Sweetwater Minnow",
+    "item": "rawsweetwaterminnow",
+    "rarity": "Common",
+    "cost": 2,
+    "quantity": 1
+  },
+  {
+    "name": "Amber Grapes",
+    "item": "ambergrapes",
+    "rarity": "Uncommon",
+    "cost": 4,
+    "quantity": 1
+  },
+  {
+    "name": "Raw Jungle Perch",
+    "item": "rawjungleperch",
+    "rarity": "Uncommon",
+    "cost": 4,
+    "quantity": 1
+  },
+  {
+    "name": "Raw Wild Seabass",
+    "item": "rawwildseabass",
+    "rarity": "Uncommon",
+    "cost": 4,
+    "quantity": 1
+  },
+  {
+    "name": "Noxious Deathcap",
+    "item": "noxiousdeathcap",
+    "rarity": "Uncommon",
+    "cost": 4,
+    "quantity": 1
+  },
+  {
+    "name": "Raw Amaranthine Eel",
+    "item": "rawamaranthineeel",
+    "rarity": "Uncommon",
+    "cost": 4,
+    "quantity": 1
+  },
+  {
+    "name": "Mulfiddich Coconut",
+    "item": "mulfiddichcoconut",
+    "rarity": "Rare",
+    "cost": 4,
+    "quantity": 1
+  },
+  {
+    "name": "Emenire Bamboo",
+    "item": "emenirebamboo",
+    "rarity": "Rare",
+    "cost": 6,
+    "quantity": 1
+  },
+  {
+    "name": "Molten Coneflower",
+    "item": "moltenconeflower",
+    "rarity": "Rare",
+    "cost": 6,
+    "quantity": 1
+  },
+  {
+    "name": "Raw Electric Emperor",
+    "item": "rawelectricemperor",
+    "rarity": "Rare",
+    "cost": 6,
+    "quantity": 1
+  },
+  {
+    "name": "Raw Gilded Snapper",
+    "item": "rawgildedsnapper",
+    "rarity": "Rare",
+    "cost": 6,
+    "quantity": 1
+  },
+  {
+    "name": "Raw Messantic Crab",
+    "item": "rawmessanticcrab",
+    "rarity": "Rare",
+    "cost": 6,
+    "quantity": 1
+  },
+  {
+    "name": "Pacific Peach",
+    "item": "pacificpeach",
+    "rarity": "Epic",
+    "cost": 6,
+    "quantity": 1
+  },
+  {
+    "name": "Dracoberries",
+    "item": "dracoberries",
+    "rarity": "Epic",
+    "cost": 8,
+    "quantity": 1
+  },
+  {
+    "name": "Raw Ayorke Squid",
+    "item": "rawayorkesquid",
+    "rarity": "Epic",
+    "cost": 8,
+    "quantity": 1
+  },
+  {
+    "name": "Raw Kraaken Carp",
+    "item": "rawkraakencarp",
+    "rarity": "Epic",
+    "cost": 8,
+    "quantity": 1
+  },
+  {
+    "name": "Oskfoil",
+    "item": "oskfoil",
+    "rarity": "Epic",
+    "cost": 8,
+    "quantity": 1
+  },
+  {
+    "name": "Raw Longnose Lobber",
+    "item": "rawlongnoselobber",
+    "rarity": "Epic",
+    "cost": 8,
+    "quantity": 1
+  },
+  {
+    "name": "Angelroot",
+    "item": "angelroot",
+    "rarity": "Legendary",
+    "cost": 10,
+    "quantity": 1
+  },
+  {
+    "name": "Demonaria",
+    "item": "demonaria",
+    "rarity": "Legendary",
+    "cost": 10,
+    "quantity": 1
+  },
+  {
+    "name": "Nepholia",
+    "item": "nepholia",
+    "rarity": "Legendary",
+    "cost": 10,
+    "quantity": 1
+  },
+  {
+    "name": "Raw Chimera Trout",
+    "item": "rawchimeratrout",
+    "rarity": "Legendary",
+    "cost": 10,
+    "quantity": 1
+  },
+  {
+    "name": "Raw Dinoray",
+    "item": "rawdinoray",
+    "rarity": "Legendary",
+    "cost": 10,
+    "quantity": 1
+  },
+  {
+    "name": "Raw Flopper",
+    "item": "rawflopper",
+    "rarity": "Legendary",
+    "cost": 10,
+    "quantity": 1
+  }
+]
