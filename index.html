@@ -184,7 +184,7 @@ async function load(){if(loading)return;loading=true;const b=$("refresh"),previo
 $('refresh').onclick=load;$('gold').oninput=goldConversion;$('enjamount').oninput=enjConversion;load();setInterval(load,300000);
 </script><script>
 (()=>{const root=document.getElementById('tools-settings'), get=id=>document.getElementById(id);
-const fields=[['fl','Fishing level',6,6,10],['fp','Fishing current nodes',7000,0,50000],['sl','Scavenging level',6,6,10],['sp','Scavenging current nodes',7000,0,50000],['ei','Enchanted Isle minutes',1,0.01,100],['vh','Veilwood minutes',1,0.01,100],['exchange','Stones per scroll',20,1,10000]];
+const fields=[['fl','Fishing level',6,6,10],['fp','Fishing current nodes',7000,0,50000],['sl','Scavenging level',6,6,10],['sp','Scavenging current nodes',7000,0,50000],['ei','Enchanted Isle minutes',1,0.1,100],['vh','Veilwood minutes',1,0.1,100],['exchange','Stones per scroll',20,1,10000]];
 const toolField=([id,label,v,min,max])=>'<label>'+label+' <input id="tp-'+id+'" type="number" min="'+min+'" max="'+max+'" step="'+(['ei','vh'].includes(id)?'0.1':'1')+'" value="'+v+'" style="width:100%;box-sizing:border-box"></label>';
 get('tools-inputs').style.display='block';get('tools-inputs').innerHTML=[['Fishing',fields.slice(0,2)],['Scavenging',fields.slice(2,4)],['Island settings',fields.slice(4)]].map(([name,group])=>'<div style="margin-bottom:12px"><strong>'+name+'</strong><div class="grid" style="margin-top:6px">'+group.map(toolField).join('')+'</div></div>').join('');
 const maps=[['Blackened Mines',3,4,0,15],['Iron Dawn',3,4.2,0,15],['Mount Olkepth',0,0,15,3.5],['Kraaken',0,0,15,3.5],['Zenarthiil',2,2,0,13.5],['Trayl',2,2.2,0,13.5]];
