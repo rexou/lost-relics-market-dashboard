@@ -1,29 +1,29 @@
 {
-  "retrieved_at": "2026-12-25T21:54:12.304521+00:00",
+  "retrieved_at": "2026-12-26T02:50:08.601925+00:00",
   "enj": {
-    "eur": 0.01459524,
-    "usd": 0.01563756,
-    "last_updated_at": 1798235642
+    "eur": 0.01460404,
+    "usd": 0.01567209,
+    "last_updated_at": 1798253395
   },
   "items": [
     {
       "image_url": "https://data.lostrelics.io/Items/ArcaneFragmentUncommon.jpg",
       "item": "arcanefragmentuncommon",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 2 hours ago 3 items 1.3 4 hours ago 2 items 1.3 13 hours ago 1 items 1.35",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 7 hours ago 3 items 1.3 9 hours ago 2 items 1.3 18 hours ago 1 items 1.35",
       "trades": [
         {
-          "age": "2 hours ago",
+          "age": "7 hours ago",
           "quantity": 3,
           "sale_value": 1.3
         },
         {
-          "age": "4 hours ago",
+          "age": "9 hours ago",
           "quantity": 2,
           "sale_value": 1.3
         },
         {
-          "age": "13 hours ago",
+          "age": "18 hours ago",
           "quantity": 1,
           "sale_value": 1.35
         }
@@ -36,20 +36,20 @@
       "image_url": "https://data.lostrelics.io/Items/ArcaneFragmentRare.jpg",
       "item": "arcanefragmentrare",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 1 hour ago 3 items 12.5 3 hours ago 1 items 11.0 4 hours ago 6 items 11.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 6 hours ago 3 items 12.5 8 hours ago 1 items 11.0 9 hours ago 6 items 11.0",
       "trades": [
         {
-          "age": "1 hour ago",
+          "age": "6 hours ago",
           "quantity": 3,
           "sale_value": 12.5
         },
         {
-          "age": "3 hours ago",
+          "age": "8 hours ago",
           "quantity": 1,
           "sale_value": 11.0
         },
         {
-          "age": "4 hours ago",
+          "age": "9 hours ago",
           "quantity": 6,
           "sale_value": 11.0
         }
@@ -62,10 +62,10 @@
       "image_url": "https://data.lostrelics.io/Items/ArcaneFragmentEpic.jpg",
       "item": "arcanefragmentepic",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 6 hours ago 2 items 39.9 1 days ago 2 items 38.0 1 days ago 1 items 34.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 11 hours ago 2 items 39.9 1 days ago 2 items 38.0 1 days ago 1 items 34.0",
       "trades": [
         {
-          "age": "6 hours ago",
+          "age": "11 hours ago",
           "quantity": 2,
           "sale_value": 39.9
         },
@@ -88,20 +88,20 @@
       "image_url": "https://data.lostrelics.io/Items/LuneriBond.jpg",
       "item": "luneribond",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 1 hour ago 10 items 139800.0 2 hours ago 2 items 139800.0 9 hours ago 4 items 139800.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 6 hours ago 10 items 139800.0 6 hours ago 2 items 139800.0 14 hours ago 4 items 139800.0",
       "trades": [
         {
-          "age": "1 hour ago",
+          "age": "6 hours ago",
           "quantity": 10,
           "sale_value": 139800.0
         },
         {
-          "age": "2 hours ago",
+          "age": "6 hours ago",
           "quantity": 2,
           "sale_value": 139800.0
         },
         {
-          "age": "9 hours ago",
+          "age": "14 hours ago",
           "quantity": 4,
           "sale_value": 139800.0
         }
@@ -114,27 +114,27 @@
       "image_url": "https://data.lostrelics.io/Items/EnchantedIslandScroll.jpg",
       "item": "enchantedislandscroll",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 1 hour ago 10 items 4950.0 2 hours ago 1 items 4900.0 2 hours ago 5 items 4900.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 4 hours ago 51 items 4800.0 4 hours ago 14 items 4850.0 4 hours ago 1 items 4850.0",
       "trades": [
         {
-          "age": "1 hour ago",
-          "quantity": 10,
-          "sale_value": 4950.0
+          "age": "4 hours ago",
+          "quantity": 51,
+          "sale_value": 4800.0
         },
         {
-          "age": "2 hours ago",
+          "age": "4 hours ago",
+          "quantity": 14,
+          "sale_value": 4850.0
+        },
+        {
+          "age": "4 hours ago",
           "quantity": 1,
-          "sale_value": 4900.0
-        },
-        {
-          "age": "2 hours ago",
-          "quantity": 5,
-          "sale_value": 4900.0
+          "sale_value": 4850.0
         }
       ],
       "trade_count": 3,
-      "quantity": 16,
-      "average_unit_price": 4931.25
+      "quantity": 66,
+      "average_unit_price": 4811.363636363636
     },
     {
       "image_url": "https://data.lostrelics.io/Items/ValorTriadTranscendent.jpg",
@@ -166,20 +166,20 @@
       "image_url": "https://data.lostrelics.io/Items/DiscreetMeleePotion.jpg",
       "item": "discreetmeleepotion",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 25 minutes ago 7 items 150.0 2 hours ago 22 items 150.0 2 hours ago 80 items 160.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 5 hours ago 7 items 150.0 7 hours ago 22 items 150.0 7 hours ago 80 items 160.0",
       "trades": [
         {
-          "age": "25 minutes ago",
+          "age": "5 hours ago",
           "quantity": 7,
           "sale_value": 150.0
         },
         {
-          "age": "2 hours ago",
+          "age": "7 hours ago",
           "quantity": 22,
           "sale_value": 150.0
         },
         {
-          "age": "2 hours ago",
+          "age": "7 hours ago",
           "quantity": 80,
           "sale_value": 160.0
         }
@@ -192,72 +192,72 @@
       "image_url": "https://data.lostrelics.io/Items/EnhancedMeleePotion.jpg",
       "item": "enhancedmeleepotion",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 1 days ago 20 items 220.0 1 days ago 2 items 220.0 2 days ago 3 items 220.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 2 hours ago 380 items 315.0 2 hours ago 27 items 300.0 1 days ago 20 items 220.0",
       "trades": [
+        {
+          "age": "2 hours ago",
+          "quantity": 380,
+          "sale_value": 315.0
+        },
+        {
+          "age": "2 hours ago",
+          "quantity": 27,
+          "sale_value": 300.0
+        },
         {
           "age": "1 days ago",
           "quantity": 20,
           "sale_value": 220.0
-        },
-        {
-          "age": "1 days ago",
-          "quantity": 2,
-          "sale_value": 220.0
-        },
-        {
-          "age": "2 days ago",
-          "quantity": 3,
-          "sale_value": 220.0
         }
       ],
       "trade_count": 3,
-      "quantity": 25,
-      "average_unit_price": 220.0
+      "quantity": 427,
+      "average_unit_price": 309.60187353629976
     },
     {
       "image_url": "https://data.lostrelics.io/Items/EliteMeleePotion.jpg",
       "item": "elitemeleepotion",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 2 hours ago 50 items 720.0 16 hours ago 22 items 555.0 18 hours ago 1 items 720.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 3 hours ago 19 items 720.0 6 hours ago 50 items 720.0 21 hours ago 22 items 555.0",
       "trades": [
         {
-          "age": "2 hours ago",
+          "age": "3 hours ago",
+          "quantity": 19,
+          "sale_value": 720.0
+        },
+        {
+          "age": "6 hours ago",
           "quantity": 50,
           "sale_value": 720.0
         },
         {
-          "age": "16 hours ago",
+          "age": "21 hours ago",
           "quantity": 22,
           "sale_value": 555.0
-        },
-        {
-          "age": "18 hours ago",
-          "quantity": 1,
-          "sale_value": 720.0
         }
       ],
       "trade_count": 3,
-      "quantity": 73,
-      "average_unit_price": 670.2739726027397
+      "quantity": 91,
+      "average_unit_price": 680.1098901098901
     },
     {
       "image_url": "https://data.lostrelics.io/Items/BloodrageElixir.jpg",
       "item": "bloodrageelixir",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 12 minutes ago 7 items 3800.0 6 hours ago 10 items 3000.0 6 hours ago 3 items 3000.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 5 hours ago 7 items 3800.0 10 hours ago 10 items 3000.0 10 hours ago 3 items 3000.0",
       "trades": [
         {
-          "age": "12 minutes ago",
+          "age": "5 hours ago",
           "quantity": 7,
           "sale_value": 3800.0
         },
         {
-          "age": "6 hours ago",
+          "age": "10 hours ago",
           "quantity": 10,
           "sale_value": 3000.0
         },
         {
-          "age": "6 hours ago",
+          "age": "10 hours ago",
           "quantity": 3,
           "sale_value": 3000.0
         }
@@ -270,7 +270,7 @@
       "image_url": "https://data.lostrelics.io/Items/LethalAdrenalinePotion.jpg",
       "item": "lethaladrenalinepotion",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 1 days ago 1 items 460.0 1 days ago 1 items 465.0 2 days ago 11 items 370.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 1 days ago 1 items 460.0 2 days ago 1 items 465.0 2 days ago 11 items 370.0",
       "trades": [
         {
           "age": "1 days ago",
@@ -278,7 +278,7 @@
           "sale_value": 460.0
         },
         {
-          "age": "1 days ago",
+          "age": "2 days ago",
           "quantity": 1,
           "sale_value": 465.0
         },
@@ -296,36 +296,36 @@
       "image_url": "https://data.lostrelics.io/Items/PrecisionsPeakPotion.jpg",
       "item": "precisionspeakpotion",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 12 minutes ago 7 items 3960.0 4 hours ago 10 items 3960.0 11 hours ago 5 items 3960.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 1 hour ago 8 items 3150.0 5 hours ago 7 items 3960.0 9 hours ago 10 items 3960.0",
       "trades": [
         {
-          "age": "12 minutes ago",
+          "age": "1 hour ago",
+          "quantity": 8,
+          "sale_value": 3150.0
+        },
+        {
+          "age": "5 hours ago",
           "quantity": 7,
           "sale_value": 3960.0
         },
         {
-          "age": "4 hours ago",
+          "age": "9 hours ago",
           "quantity": 10,
-          "sale_value": 3960.0
-        },
-        {
-          "age": "11 hours ago",
-          "quantity": 5,
           "sale_value": 3960.0
         }
       ],
       "trade_count": 3,
-      "quantity": 22,
-      "average_unit_price": 3960.0
+      "quantity": 25,
+      "average_unit_price": 3700.8
     },
     {
       "image_url": "https://data.lostrelics.io/Items/RuthlessPotion.jpg",
       "item": "ruthlesspotion",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 5 hours ago 100 items 105.0 2 days ago 2 items 140.0 2 days ago 33 items 145.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 10 hours ago 100 items 105.0 2 days ago 2 items 140.0 2 days ago 33 items 145.0",
       "trades": [
         {
-          "age": "5 hours ago",
+          "age": "10 hours ago",
           "quantity": 100,
           "sale_value": 105.0
         },
@@ -348,85 +348,85 @@
       "image_url": "https://data.lostrelics.io/Items/TransluminationPotion.jpg",
       "item": "transluminationpotion",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 1 hour ago 300 items 265.0 16 hours ago 28 items 265.0 2 days ago 100 items 265.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 2 hours ago 200 items 350.0 2 hours ago 100 items 350.0 2 hours ago 141 items 345.0",
       "trades": [
         {
-          "age": "1 hour ago",
-          "quantity": 300,
-          "sale_value": 265.0
+          "age": "2 hours ago",
+          "quantity": 200,
+          "sale_value": 350.0
         },
         {
-          "age": "16 hours ago",
-          "quantity": 28,
-          "sale_value": 265.0
-        },
-        {
-          "age": "2 days ago",
+          "age": "2 hours ago",
           "quantity": 100,
-          "sale_value": 265.0
+          "sale_value": 350.0
+        },
+        {
+          "age": "2 hours ago",
+          "quantity": 141,
+          "sale_value": 345.0
         }
       ],
       "trade_count": 3,
-      "quantity": 428,
-      "average_unit_price": 265.0
+      "quantity": 441,
+      "average_unit_price": 348.4013605442177
     },
     {
       "image_url": "https://data.lostrelics.io/Items/DracoJuice.jpg",
       "item": "dracojuice",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 2 days ago 30 items 395.0 2 days ago 75 items 390.0 3 days ago 3 items 395.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 4 hours ago 38 items 350.0 2 days ago 30 items 395.0 3 days ago 75 items 390.0",
       "trades": [
+        {
+          "age": "4 hours ago",
+          "quantity": 38,
+          "sale_value": 350.0
+        },
         {
           "age": "2 days ago",
           "quantity": 30,
           "sale_value": 395.0
         },
         {
-          "age": "2 days ago",
+          "age": "3 days ago",
           "quantity": 75,
           "sale_value": 390.0
-        },
-        {
-          "age": "3 days ago",
-          "quantity": 3,
-          "sale_value": 395.0
         }
       ],
       "trade_count": 3,
-      "quantity": 108,
-      "average_unit_price": 391.52777777777777
+      "quantity": 143,
+      "average_unit_price": 380.4195804195804
     },
     {
       "image_url": "https://data.lostrelics.io/Items/GuardiansDemiseBrew.jpg",
       "item": "guardiansdemisebrew",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 10 hours ago 1 items 635.0 12 hours ago 3 items 635.0 12 hours ago 1 items 635.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 1 hour ago 1 items 635.0 2 hours ago 1 items 635.0 15 hours ago 1 items 635.0",
       "trades": [
         {
-          "age": "10 hours ago",
+          "age": "1 hour ago",
           "quantity": 1,
           "sale_value": 635.0
         },
         {
-          "age": "12 hours ago",
-          "quantity": 3,
+          "age": "2 hours ago",
+          "quantity": 1,
           "sale_value": 635.0
         },
         {
-          "age": "12 hours ago",
+          "age": "15 hours ago",
           "quantity": 1,
           "sale_value": 635.0
         }
       ],
       "trade_count": 3,
-      "quantity": 5,
+      "quantity": 3,
       "average_unit_price": 635.0
     },
     {
       "image_url": "https://data.lostrelics.io/Items/Drakkona.jpg",
       "item": "drakkona",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 1 hour ago 1 items 600.0 11 hours ago 1 items 600.0 1 days ago 1 items 700.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 1 hour ago 1 items 600.0 4 hours ago 5 items 600.0 6 hours ago 1 items 600.0",
       "trades": [
         {
           "age": "1 hour ago",
@@ -434,19 +434,19 @@
           "sale_value": 600.0
         },
         {
-          "age": "11 hours ago",
-          "quantity": 1,
+          "age": "4 hours ago",
+          "quantity": 5,
           "sale_value": 600.0
         },
         {
-          "age": "1 days ago",
+          "age": "6 hours ago",
           "quantity": 1,
-          "sale_value": 700.0
+          "sale_value": 600.0
         }
       ],
       "trade_count": 3,
-      "quantity": 3,
-      "average_unit_price": 633.3333333333334
+      "quantity": 7,
+      "average_unit_price": 600.0
     },
     {
       "image_url": "https://data.lostrelics.io/Items/BastionBrew.jpg",
@@ -478,15 +478,15 @@
       "image_url": "https://data.lostrelics.io/Items/MandateFracture.jpg",
       "item": "mandatefracture",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 1 days ago 15 items 2480.0 1 days ago 2 items 2480.0 5 days ago 1 items 2480.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 2 days ago 15 items 2480.0 2 days ago 2 items 2480.0 5 days ago 1 items 2480.0",
       "trades": [
         {
-          "age": "1 days ago",
+          "age": "2 days ago",
           "quantity": 15,
           "sale_value": 2480.0
         },
         {
-          "age": "1 days ago",
+          "age": "2 days ago",
           "quantity": 2,
           "sale_value": 2480.0
         },
@@ -504,15 +504,15 @@
       "image_url": "https://data.lostrelics.io/Items/KingsPopcorn.jpg",
       "item": "kingspopcorn",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 16 hours ago 23 items 2010.0 1 days ago 15 items 2960.0 2 days ago 14 items 2500.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 21 hours ago 23 items 2010.0 2 days ago 15 items 2960.0 2 days ago 14 items 2500.0",
       "trades": [
         {
-          "age": "16 hours ago",
+          "age": "21 hours ago",
           "quantity": 23,
           "sale_value": 2010.0
         },
         {
-          "age": "1 days ago",
+          "age": "2 days ago",
           "quantity": 15,
           "sale_value": 2960.0
         },
@@ -530,21 +530,21 @@
       "image_url": "https://data.lostrelics.io/Items/NightmareVault.jpg",
       "item": "nightmarevault",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 2 hours ago 1 items 80000.0 6 hours ago 2 items 80000.0 6 hours ago 1 items 80000.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 3 hours ago 1 items 80000.0 7 hours ago 1 items 80000.0 11 hours ago 2 items 80000.0",
       "trades": [
         {
-          "age": "2 hours ago",
+          "age": "3 hours ago",
           "quantity": 1,
           "sale_value": 80000.0
         },
         {
-          "age": "6 hours ago",
+          "age": "7 hours ago",
+          "quantity": 1,
+          "sale_value": 80000.0
+        },
+        {
+          "age": "11 hours ago",
           "quantity": 2,
-          "sale_value": 80000.0
-        },
-        {
-          "age": "6 hours ago",
-          "quantity": 1,
           "sale_value": 80000.0
         }
       ],
@@ -556,36 +556,36 @@
       "image_url": "https://data.lostrelics.io/Items/FrostfallVault.jpg",
       "item": "frostfallvault",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 16 hours ago 1 items 330000.0 1 days ago 1 items 330000.0 1 days ago 2 items 330000.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 4 hours ago 1 items 330000.0 21 hours ago 1 items 330000.0 1 days ago 1 items 330000.0",
       "trades": [
         {
-          "age": "16 hours ago",
+          "age": "4 hours ago",
+          "quantity": 1,
+          "sale_value": 330000.0
+        },
+        {
+          "age": "21 hours ago",
           "quantity": 1,
           "sale_value": 330000.0
         },
         {
           "age": "1 days ago",
           "quantity": 1,
-          "sale_value": 330000.0
-        },
-        {
-          "age": "1 days ago",
-          "quantity": 2,
           "sale_value": 330000.0
         }
       ],
       "trade_count": 3,
-      "quantity": 4,
+      "quantity": 3,
       "average_unit_price": 330000.0
     },
     {
       "image_url": "https://data.lostrelics.io/Items/GuardiansWarchest.jpg",
       "item": "guardianswarchest",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 7 hours ago 1 items 50.0 1 days ago 1 items 50.0 1 days ago 1 items 50.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 12 hours ago 1 items 50.0 1 days ago 1 items 50.0 1 days ago 1 items 50.0",
       "trades": [
         {
-          "age": "7 hours ago",
+          "age": "12 hours ago",
           "quantity": 1,
           "sale_value": 50.0
         },
@@ -634,27 +634,27 @@
       "image_url": "https://data.lostrelics.io/Items/ChristmasPresent.jpg",
       "item": "christmaspresent",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 12 minutes ago 4 items 1240.0 13 minutes ago 25 items 1240.0 13 minutes ago 4 items 1260.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 1 hour ago 15 items 1240.0 1 hour ago 10 items 1240.0 1 hour ago 12 items 1240.0",
       "trades": [
         {
-          "age": "12 minutes ago",
-          "quantity": 4,
+          "age": "1 hour ago",
+          "quantity": 15,
           "sale_value": 1240.0
         },
         {
-          "age": "13 minutes ago",
-          "quantity": 25,
+          "age": "1 hour ago",
+          "quantity": 10,
           "sale_value": 1240.0
         },
         {
-          "age": "13 minutes ago",
-          "quantity": 4,
-          "sale_value": 1260.0
+          "age": "1 hour ago",
+          "quantity": 12,
+          "sale_value": 1240.0
         }
       ],
       "trade_count": 3,
-      "quantity": 33,
-      "average_unit_price": 1242.4242424242425
+      "quantity": 37,
+      "average_unit_price": 1240.0
     },
     {
       "image_url": "https://data.lostrelics.io/Items/DescendingNightmareKey.jpg",
@@ -696,20 +696,20 @@
       "image_url": "https://data.lostrelics.io/Items/ElkinGrass.jpg",
       "item": "elkingrass",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 23 minutes ago 1 items 25.0 5 hours ago 1 items 25.0 6 hours ago 1 items 25.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 5 hours ago 1 items 25.0 10 hours ago 1 items 25.0 11 hours ago 1 items 25.0",
       "trades": [
-        {
-          "age": "23 minutes ago",
-          "quantity": 1,
-          "sale_value": 25.0
-        },
         {
           "age": "5 hours ago",
           "quantity": 1,
           "sale_value": 25.0
         },
         {
-          "age": "6 hours ago",
+          "age": "10 hours ago",
+          "quantity": 1,
+          "sale_value": 25.0
+        },
+        {
+          "age": "11 hours ago",
           "quantity": 1,
           "sale_value": 25.0
         }
@@ -722,10 +722,10 @@
       "image_url": "https://data.lostrelics.io/Items/QuailEggs.jpg",
       "item": "quaileggs",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 11 hours ago 2 items 1.0 2 days ago 1 items 1.0 4 days ago 28 items 1.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 16 hours ago 2 items 1.0 2 days ago 1 items 1.0 4 days ago 28 items 1.0",
       "trades": [
         {
-          "age": "11 hours ago",
+          "age": "16 hours ago",
           "quantity": 2,
           "sale_value": 1.0
         },
@@ -748,20 +748,20 @@
       "image_url": "https://data.lostrelics.io/Items/RawBronTrout.jpg",
       "item": "rawbrontrout",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 22 minutes ago 9 items 25.0 3 hours ago 6 items 25.0 4 hours ago 2 items 25.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 5 hours ago 9 items 25.0 8 hours ago 6 items 25.0 9 hours ago 2 items 25.0",
       "trades": [
         {
-          "age": "22 minutes ago",
+          "age": "5 hours ago",
           "quantity": 9,
           "sale_value": 25.0
         },
         {
-          "age": "3 hours ago",
+          "age": "8 hours ago",
           "quantity": 6,
           "sale_value": 25.0
         },
         {
-          "age": "4 hours ago",
+          "age": "9 hours ago",
           "quantity": 2,
           "sale_value": 25.0
         }
@@ -774,20 +774,20 @@
       "image_url": "https://data.lostrelics.io/Items/RawHarnvasHopper.jpg",
       "item": "rawharnvashopper",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 22 minutes ago 8 items 25.0 3 hours ago 6 items 25.0 4 hours ago 2 items 25.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 5 hours ago 8 items 25.0 8 hours ago 6 items 25.0 9 hours ago 2 items 25.0",
       "trades": [
         {
-          "age": "22 minutes ago",
+          "age": "5 hours ago",
           "quantity": 8,
           "sale_value": 25.0
         },
         {
-          "age": "3 hours ago",
+          "age": "8 hours ago",
           "quantity": 6,
           "sale_value": 25.0
         },
         {
-          "age": "4 hours ago",
+          "age": "9 hours ago",
           "quantity": 2,
           "sale_value": 25.0
         }
@@ -800,15 +800,15 @@
       "image_url": "https://data.lostrelics.io/Items/ZestyForafruit.jpg",
       "item": "zestyforafruit",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 5 hours ago 1 items 20.0 6 hours ago 3 items 25.0 2 days ago 1 items 25.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 10 hours ago 1 items 20.0 11 hours ago 3 items 25.0 2 days ago 1 items 25.0",
       "trades": [
         {
-          "age": "5 hours ago",
+          "age": "10 hours ago",
           "quantity": 1,
           "sale_value": 20.0
         },
         {
-          "age": "6 hours ago",
+          "age": "11 hours ago",
           "quantity": 3,
           "sale_value": 25.0
         },
@@ -826,15 +826,15 @@
       "image_url": "https://data.lostrelics.io/Items/RawSweetwaterMinnow.jpg",
       "item": "rawsweetwaterminnow",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 22 minutes ago 1 items 35.0 5 hours ago 2 items 35.0 2 days ago 19 items 35.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 5 hours ago 1 items 35.0 10 hours ago 2 items 35.0 2 days ago 19 items 35.0",
       "trades": [
         {
-          "age": "22 minutes ago",
+          "age": "5 hours ago",
           "quantity": 1,
           "sale_value": 35.0
         },
         {
-          "age": "5 hours ago",
+          "age": "10 hours ago",
           "quantity": 2,
           "sale_value": 35.0
         },
@@ -852,20 +852,20 @@
       "image_url": "https://data.lostrelics.io/Items/AmberGrapes.jpg",
       "item": "ambergrapes",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 2 hours ago 1 items 120.0 3 hours ago 2 items 120.0 5 hours ago 1 items 120.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 7 hours ago 1 items 120.0 8 hours ago 2 items 120.0 10 hours ago 1 items 120.0",
       "trades": [
         {
-          "age": "2 hours ago",
+          "age": "7 hours ago",
           "quantity": 1,
           "sale_value": 120.0
         },
         {
-          "age": "3 hours ago",
+          "age": "8 hours ago",
           "quantity": 2,
           "sale_value": 120.0
         },
         {
-          "age": "5 hours ago",
+          "age": "10 hours ago",
           "quantity": 1,
           "sale_value": 120.0
         }
@@ -878,20 +878,20 @@
       "image_url": "https://data.lostrelics.io/Items/RawJunglePerch.jpg",
       "item": "rawjungleperch",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 3 hours ago 1 items 80.0 5 hours ago 1 items 80.0 5 hours ago 4 items 80.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 8 hours ago 1 items 80.0 10 hours ago 1 items 80.0 10 hours ago 4 items 80.0",
       "trades": [
         {
-          "age": "3 hours ago",
+          "age": "8 hours ago",
           "quantity": 1,
           "sale_value": 80.0
         },
         {
-          "age": "5 hours ago",
+          "age": "10 hours ago",
           "quantity": 1,
           "sale_value": 80.0
         },
         {
-          "age": "5 hours ago",
+          "age": "10 hours ago",
           "quantity": 4,
           "sale_value": 80.0
         }
@@ -904,20 +904,20 @@
       "image_url": "https://data.lostrelics.io/Items/RawWildSeabass.jpg",
       "item": "rawwildseabass",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 1 hour ago 10 items 100.0 6 hours ago 2 items 65.0 21 hours ago 10 items 100.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 6 hours ago 10 items 100.0 11 hours ago 2 items 65.0 1 days ago 10 items 100.0",
       "trades": [
         {
-          "age": "1 hour ago",
+          "age": "6 hours ago",
           "quantity": 10,
           "sale_value": 100.0
         },
         {
-          "age": "6 hours ago",
+          "age": "11 hours ago",
           "quantity": 2,
           "sale_value": 65.0
         },
         {
-          "age": "21 hours ago",
+          "age": "1 days ago",
           "quantity": 10,
           "sale_value": 100.0
         }
@@ -930,20 +930,20 @@
       "image_url": "https://data.lostrelics.io/Items/NoxiousDeathcap.jpg",
       "item": "noxiousdeathcap",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 23 minutes ago 1 items 95.0 2 hours ago 5 items 95.0 4 hours ago 10 items 95.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 5 hours ago 1 items 95.0 6 hours ago 5 items 95.0 9 hours ago 10 items 95.0",
       "trades": [
         {
-          "age": "23 minutes ago",
+          "age": "5 hours ago",
           "quantity": 1,
           "sale_value": 95.0
         },
         {
-          "age": "2 hours ago",
+          "age": "6 hours ago",
           "quantity": 5,
           "sale_value": 95.0
         },
         {
-          "age": "4 hours ago",
+          "age": "9 hours ago",
           "quantity": 10,
           "sale_value": 95.0
         }
@@ -956,20 +956,20 @@
       "image_url": "https://data.lostrelics.io/Items/RawAmaranthineEel.jpg",
       "item": "rawamaranthineeel",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 2 hours ago 5 items 80.0 3 hours ago 1 items 80.0 14 hours ago 1 items 80.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 6 hours ago 5 items 80.0 8 hours ago 1 items 80.0 19 hours ago 1 items 80.0",
       "trades": [
         {
-          "age": "2 hours ago",
+          "age": "6 hours ago",
           "quantity": 5,
           "sale_value": 80.0
         },
         {
-          "age": "3 hours ago",
+          "age": "8 hours ago",
           "quantity": 1,
           "sale_value": 80.0
         },
         {
-          "age": "14 hours ago",
+          "age": "19 hours ago",
           "quantity": 1,
           "sale_value": 80.0
         }
@@ -1008,10 +1008,10 @@
       "image_url": "https://data.lostrelics.io/Items/EmenireBamboo.jpg",
       "item": "emenirebamboo",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 14 hours ago 1 items 130.0 1 days ago 2 items 130.0 2 days ago 1 items 220.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 19 hours ago 1 items 130.0 1 days ago 2 items 130.0 2 days ago 1 items 220.0",
       "trades": [
         {
-          "age": "14 hours ago",
+          "age": "19 hours ago",
           "quantity": 1,
           "sale_value": 130.0
         },
@@ -1034,20 +1034,20 @@
       "image_url": "https://data.lostrelics.io/Items/MoltenConeflower.jpg",
       "item": "moltenconeflower",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 6 hours ago 2 items 125.0 11 hours ago 1 items 125.0 14 hours ago 3 items 125.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 11 hours ago 2 items 125.0 16 hours ago 1 items 125.0 19 hours ago 3 items 125.0",
       "trades": [
         {
-          "age": "6 hours ago",
+          "age": "11 hours ago",
           "quantity": 2,
           "sale_value": 125.0
         },
         {
-          "age": "11 hours ago",
+          "age": "16 hours ago",
           "quantity": 1,
           "sale_value": 125.0
         },
         {
-          "age": "14 hours ago",
+          "age": "19 hours ago",
           "quantity": 3,
           "sale_value": 125.0
         }
@@ -1060,20 +1060,20 @@
       "image_url": "https://data.lostrelics.io/Items/RawElectricEmperor.jpg",
       "item": "rawelectricemperor",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 2 hours ago 1 items 120.0 14 hours ago 1 items 120.0 1 days ago 4 items 120.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 6 hours ago 1 items 120.0 19 hours ago 1 items 120.0 2 days ago 4 items 120.0",
       "trades": [
         {
-          "age": "2 hours ago",
+          "age": "6 hours ago",
           "quantity": 1,
           "sale_value": 120.0
         },
         {
-          "age": "14 hours ago",
+          "age": "19 hours ago",
           "quantity": 1,
           "sale_value": 120.0
         },
         {
-          "age": "1 days ago",
+          "age": "2 days ago",
           "quantity": 4,
           "sale_value": 120.0
         }
@@ -1086,10 +1086,10 @@
       "image_url": "https://data.lostrelics.io/Items/RawGildedSnapper.jpg",
       "item": "rawgildedsnapper",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 6 hours ago 1 items 120.0 1 days ago 2 items 120.0 1 days ago 1 items 120.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 11 hours ago 1 items 120.0 1 days ago 2 items 120.0 2 days ago 1 items 120.0",
       "trades": [
         {
-          "age": "6 hours ago",
+          "age": "11 hours ago",
           "quantity": 1,
           "sale_value": 120.0
         },
@@ -1099,7 +1099,7 @@
           "sale_value": 120.0
         },
         {
-          "age": "1 days ago",
+          "age": "2 days ago",
           "quantity": 1,
           "sale_value": 120.0
         }
@@ -1112,15 +1112,15 @@
       "image_url": "https://data.lostrelics.io/Items/RawMessanticCrab.jpg",
       "item": "rawmessanticcrab",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 3 hours ago 2 items 110.0 6 hours ago 1 items 110.0 1 days ago 1 items 105.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 8 hours ago 2 items 110.0 11 hours ago 1 items 110.0 1 days ago 1 items 105.0",
       "trades": [
         {
-          "age": "3 hours ago",
+          "age": "8 hours ago",
           "quantity": 2,
           "sale_value": 110.0
         },
         {
-          "age": "6 hours ago",
+          "age": "11 hours ago",
           "quantity": 1,
           "sale_value": 110.0
         },
@@ -1164,72 +1164,72 @@
       "image_url": "https://data.lostrelics.io/Items/Dracoberries.jpg",
       "item": "dracoberries",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 5 hours ago 2 items 195.0 6 hours ago 1 items 195.0 14 hours ago 1 items 195.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 2 hours ago 60 items 365.0 4 hours ago 22 items 195.0 10 hours ago 2 items 195.0",
       "trades": [
         {
-          "age": "5 hours ago",
+          "age": "2 hours ago",
+          "quantity": 60,
+          "sale_value": 365.0
+        },
+        {
+          "age": "4 hours ago",
+          "quantity": 22,
+          "sale_value": 195.0
+        },
+        {
+          "age": "10 hours ago",
           "quantity": 2,
-          "sale_value": 195.0
-        },
-        {
-          "age": "6 hours ago",
-          "quantity": 1,
-          "sale_value": 195.0
-        },
-        {
-          "age": "14 hours ago",
-          "quantity": 1,
           "sale_value": 195.0
         }
       ],
       "trade_count": 3,
-      "quantity": 4,
-      "average_unit_price": 195.0
+      "quantity": 84,
+      "average_unit_price": 316.42857142857144
     },
     {
       "image_url": "https://data.lostrelics.io/Items/RawAyorkeSquid.jpg",
       "item": "rawayorkesquid",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 23 minutes ago 1 items 290.0 2 hours ago 1 items 290.0 4 hours ago 1 items 290.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 4 hours ago 24 items 310.0 5 hours ago 1 items 290.0 6 hours ago 1 items 290.0",
       "trades": [
         {
-          "age": "23 minutes ago",
-          "quantity": 1,
-          "sale_value": 290.0
-        },
-        {
-          "age": "2 hours ago",
-          "quantity": 1,
-          "sale_value": 290.0
-        },
-        {
           "age": "4 hours ago",
+          "quantity": 24,
+          "sale_value": 310.0
+        },
+        {
+          "age": "5 hours ago",
+          "quantity": 1,
+          "sale_value": 290.0
+        },
+        {
+          "age": "6 hours ago",
           "quantity": 1,
           "sale_value": 290.0
         }
       ],
       "trade_count": 3,
-      "quantity": 3,
-      "average_unit_price": 290.0
+      "quantity": 26,
+      "average_unit_price": 308.46153846153845
     },
     {
       "image_url": "https://data.lostrelics.io/Items/RawKraakenCarp.jpg",
       "item": "rawkraakencarp",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 1 hour ago 8 items 160.0 4 hours ago 138 items 300.0 4 hours ago 194 items 300.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 6 hours ago 8 items 160.0 9 hours ago 138 items 300.0 9 hours ago 194 items 300.0",
       "trades": [
         {
-          "age": "1 hour ago",
+          "age": "6 hours ago",
           "quantity": 8,
           "sale_value": 160.0
         },
         {
-          "age": "4 hours ago",
+          "age": "9 hours ago",
           "quantity": 138,
           "sale_value": 300.0
         },
         {
-          "age": "4 hours ago",
+          "age": "9 hours ago",
           "quantity": 194,
           "sale_value": 300.0
         }
@@ -1242,46 +1242,46 @@
       "image_url": "https://data.lostrelics.io/Items/Oskfoil.jpg",
       "item": "oskfoil",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 23 minutes ago 1 items 265.0 3 hours ago 1 items 265.0 4 hours ago 1 items 265.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 4 hours ago 2 items 265.0 5 hours ago 1 items 265.0 8 hours ago 1 items 265.0",
       "trades": [
         {
-          "age": "23 minutes ago",
-          "quantity": 1,
-          "sale_value": 265.0
-        },
-        {
-          "age": "3 hours ago",
-          "quantity": 1,
-          "sale_value": 265.0
-        },
-        {
           "age": "4 hours ago",
+          "quantity": 2,
+          "sale_value": 265.0
+        },
+        {
+          "age": "5 hours ago",
+          "quantity": 1,
+          "sale_value": 265.0
+        },
+        {
+          "age": "8 hours ago",
           "quantity": 1,
           "sale_value": 265.0
         }
       ],
       "trade_count": 3,
-      "quantity": 3,
+      "quantity": 4,
       "average_unit_price": 265.0
     },
     {
       "image_url": "https://data.lostrelics.io/Items/RawLongnoseLobber.jpg",
       "item": "rawlongnoselobber",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 4 hours ago 37 items 320.0 4 hours ago 106 items 300.0 5 hours ago 1 items 120.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 9 hours ago 37 items 320.0 9 hours ago 106 items 300.0 10 hours ago 1 items 120.0",
       "trades": [
         {
-          "age": "4 hours ago",
+          "age": "9 hours ago",
           "quantity": 37,
           "sale_value": 320.0
         },
         {
-          "age": "4 hours ago",
+          "age": "9 hours ago",
           "quantity": 106,
           "sale_value": 300.0
         },
         {
-          "age": "5 hours ago",
+          "age": "10 hours ago",
           "quantity": 1,
           "sale_value": 120.0
         }
@@ -1294,145 +1294,145 @@
       "image_url": "https://data.lostrelics.io/Items/Angelroot.jpg",
       "item": "angelroot",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 4 hours ago 1 items 450.0 7 hours ago 7 items 380.0 18 hours ago 1 items 450.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 2 hours ago 1 items 450.0 4 hours ago 3 items 380.0 9 hours ago 1 items 450.0",
       "trades": [
         {
-          "age": "4 hours ago",
+          "age": "2 hours ago",
           "quantity": 1,
           "sale_value": 450.0
         },
         {
-          "age": "7 hours ago",
-          "quantity": 7,
+          "age": "4 hours ago",
+          "quantity": 3,
           "sale_value": 380.0
         },
         {
-          "age": "18 hours ago",
+          "age": "9 hours ago",
           "quantity": 1,
           "sale_value": 450.0
         }
       ],
       "trade_count": 3,
-      "quantity": 9,
-      "average_unit_price": 395.55555555555554
+      "quantity": 5,
+      "average_unit_price": 408.0
     },
     {
       "image_url": "https://data.lostrelics.io/Items/Demonaria.jpg",
       "item": "demonaria",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 24 minutes ago 3 items 400.0 3 hours ago 4 items 400.0 4 hours ago 129 items 525.0",
-      "trades": [
-        {
-          "age": "24 minutes ago",
-          "quantity": 3,
-          "sale_value": 400.0
-        },
-        {
-          "age": "3 hours ago",
-          "quantity": 4,
-          "sale_value": 400.0
-        },
-        {
-          "age": "4 hours ago",
-          "quantity": 129,
-          "sale_value": 525.0
-        }
-      ],
-      "trade_count": 3,
-      "quantity": 136,
-      "average_unit_price": 518.5661764705883
-    },
-    {
-      "image_url": "https://data.lostrelics.io/Items/Nepholia.jpg",
-      "item": "nepholia",
-      "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 4 hours ago 190 items 500.0 14 hours ago 1 items 335.0 2 days ago 1 items 330.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 4 hours ago 2 items 400.0 5 hours ago 3 items 400.0 8 hours ago 4 items 400.0",
       "trades": [
         {
           "age": "4 hours ago",
-          "quantity": 190,
-          "sale_value": 500.0
-        },
-        {
-          "age": "14 hours ago",
-          "quantity": 1,
-          "sale_value": 335.0
-        },
-        {
-          "age": "2 days ago",
-          "quantity": 1,
-          "sale_value": 330.0
-        }
-      ],
-      "trade_count": 3,
-      "quantity": 192,
-      "average_unit_price": 498.2552083333333
-    },
-    {
-      "image_url": "https://data.lostrelics.io/Items/RawChimeraTrout.jpg",
-      "item": "rawchimeratrout",
-      "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 3 hours ago 1 items 625.0 4 hours ago 149 items 500.0 4 hours ago 136 items 495.0",
-      "trades": [
-        {
-          "age": "3 hours ago",
-          "quantity": 1,
-          "sale_value": 625.0
-        },
-        {
-          "age": "4 hours ago",
-          "quantity": 149,
-          "sale_value": 500.0
-        },
-        {
-          "age": "4 hours ago",
-          "quantity": 136,
-          "sale_value": 495.0
-        }
-      ],
-      "trade_count": 3,
-      "quantity": 286,
-      "average_unit_price": 498.05944055944053
-    },
-    {
-      "image_url": "https://data.lostrelics.io/Items/RawDinoray.jpg",
-      "item": "rawdinoray",
-      "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 2 hours ago 5 items 320.0 4 hours ago 215 items 695.0 4 hours ago 47 items 550.0",
-      "trades": [
-        {
-          "age": "2 hours ago",
-          "quantity": 5,
-          "sale_value": 320.0
-        },
-        {
-          "age": "4 hours ago",
-          "quantity": 215,
-          "sale_value": 695.0
-        },
-        {
-          "age": "4 hours ago",
-          "quantity": 47,
-          "sale_value": 550.0
-        }
-      ],
-      "trade_count": 3,
-      "quantity": 267,
-      "average_unit_price": 662.4531835205993
-    },
-    {
-      "image_url": "https://data.lostrelics.io/Items/RawFlopper.jpg",
-      "item": "rawflopper",
-      "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 2 hours ago 2 items 400.0 5 hours ago 1 items 400.0 1 days ago 84 items 440.0",
-      "trades": [
-        {
-          "age": "2 hours ago",
           "quantity": 2,
           "sale_value": 400.0
         },
         {
           "age": "5 hours ago",
+          "quantity": 3,
+          "sale_value": 400.0
+        },
+        {
+          "age": "8 hours ago",
+          "quantity": 4,
+          "sale_value": 400.0
+        }
+      ],
+      "trade_count": 3,
+      "quantity": 9,
+      "average_unit_price": 400.0
+    },
+    {
+      "image_url": "https://data.lostrelics.io/Items/Nepholia.jpg",
+      "item": "nepholia",
+      "status": "retrieved_unverified",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 4 hours ago 3 items 335.0 9 hours ago 190 items 500.0 19 hours ago 1 items 335.0",
+      "trades": [
+        {
+          "age": "4 hours ago",
+          "quantity": 3,
+          "sale_value": 335.0
+        },
+        {
+          "age": "9 hours ago",
+          "quantity": 190,
+          "sale_value": 500.0
+        },
+        {
+          "age": "19 hours ago",
+          "quantity": 1,
+          "sale_value": 335.0
+        }
+      ],
+      "trade_count": 3,
+      "quantity": 194,
+      "average_unit_price": 496.5979381443299
+    },
+    {
+      "image_url": "https://data.lostrelics.io/Items/RawChimeraTrout.jpg",
+      "item": "rawchimeratrout",
+      "status": "retrieved_unverified",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 4 hours ago 2 items 325.0 8 hours ago 1 items 625.0 9 hours ago 149 items 500.0",
+      "trades": [
+        {
+          "age": "4 hours ago",
+          "quantity": 2,
+          "sale_value": 325.0
+        },
+        {
+          "age": "8 hours ago",
+          "quantity": 1,
+          "sale_value": 625.0
+        },
+        {
+          "age": "9 hours ago",
+          "quantity": 149,
+          "sale_value": 500.0
+        }
+      ],
+      "trade_count": 3,
+      "quantity": 152,
+      "average_unit_price": 498.51973684210526
+    },
+    {
+      "image_url": "https://data.lostrelics.io/Items/RawDinoray.jpg",
+      "item": "rawdinoray",
+      "status": "retrieved_unverified",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 4 hours ago 2 items 320.0 6 hours ago 5 items 320.0 9 hours ago 215 items 695.0",
+      "trades": [
+        {
+          "age": "4 hours ago",
+          "quantity": 2,
+          "sale_value": 320.0
+        },
+        {
+          "age": "6 hours ago",
+          "quantity": 5,
+          "sale_value": 320.0
+        },
+        {
+          "age": "9 hours ago",
+          "quantity": 215,
+          "sale_value": 695.0
+        }
+      ],
+      "trade_count": 3,
+      "quantity": 222,
+      "average_unit_price": 683.1756756756756
+    },
+    {
+      "image_url": "https://data.lostrelics.io/Items/RawFlopper.jpg",
+      "item": "rawflopper",
+      "status": "retrieved_unverified",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 6 hours ago 2 items 400.0 10 hours ago 1 items 400.0 1 days ago 84 items 440.0",
+      "trades": [
+        {
+          "age": "6 hours ago",
+          "quantity": 2,
+          "sale_value": 400.0
+        },
+        {
+          "age": "10 hours ago",
           "quantity": 1,
           "sale_value": 400.0
         },
@@ -1450,20 +1450,20 @@
       "image_url": "https://data.lostrelics.io/Items/BoneDust.jpg",
       "item": "bonedust",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 17 minutes ago 175 items 3.0 1 hour ago 100 items 4.0 1 hour ago 140 items 4.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 5 hours ago 175 items 3.0 6 hours ago 100 items 4.0 6 hours ago 140 items 4.0",
       "trades": [
         {
-          "age": "17 minutes ago",
+          "age": "5 hours ago",
           "quantity": 175,
           "sale_value": 3.0
         },
         {
-          "age": "1 hour ago",
+          "age": "6 hours ago",
           "quantity": 100,
           "sale_value": 4.0
         },
         {
-          "age": "1 hour ago",
+          "age": "6 hours ago",
           "quantity": 140,
           "sale_value": 4.0
         }
@@ -1476,8 +1476,13 @@
       "image_url": "https://data.lostrelics.io/Items/DiscreetRangedPotion.jpg",
       "item": "discreetrangedpotion",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 1 days ago 100 items 135.0 2 days ago 55 items 200.0 3 days ago 1 items 125.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 2 hours ago 16 items 160.0 1 days ago 100 items 135.0 2 days ago 55 items 200.0",
       "trades": [
+        {
+          "age": "2 hours ago",
+          "quantity": 16,
+          "sale_value": 160.0
+        },
         {
           "age": "1 days ago",
           "quantity": 100,
@@ -1487,30 +1492,25 @@
           "age": "2 days ago",
           "quantity": 55,
           "sale_value": 200.0
-        },
-        {
-          "age": "3 days ago",
-          "quantity": 1,
-          "sale_value": 125.0
         }
       ],
       "trade_count": 3,
-      "quantity": 156,
-      "average_unit_price": 157.85256410256412
+      "quantity": 171,
+      "average_unit_price": 158.24561403508773
     },
     {
       "image_url": "https://data.lostrelics.io/Items/DiscreetMagicPotion.jpg",
       "item": "discreetmagicpotion",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 15 minutes ago 1 items 400.0 2 hours ago 14 items 160.0 1 days ago 10 items 160.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 5 hours ago 1 items 400.0 7 hours ago 14 items 160.0 1 days ago 10 items 160.0",
       "trades": [
         {
-          "age": "15 minutes ago",
+          "age": "5 hours ago",
           "quantity": 1,
           "sale_value": 400.0
         },
         {
-          "age": "2 hours ago",
+          "age": "7 hours ago",
           "quantity": 14,
           "sale_value": 160.0
         },
@@ -1528,20 +1528,20 @@
       "image_url": "https://data.lostrelics.io/Items/RuneDust.jpg",
       "item": "runedust",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 1 hour ago 230 items 5.0 5 hours ago 2995 items 5.0 10 hours ago 37205 items 7.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 6 hours ago 230 items 5.0 10 hours ago 2995 items 5.0 15 hours ago 37205 items 7.0",
       "trades": [
         {
-          "age": "1 hour ago",
+          "age": "6 hours ago",
           "quantity": 230,
           "sale_value": 5.0
         },
         {
-          "age": "5 hours ago",
+          "age": "10 hours ago",
           "quantity": 2995,
           "sale_value": 5.0
         },
         {
-          "age": "10 hours ago",
+          "age": "15 hours ago",
           "quantity": 37205,
           "sale_value": 7.0
         }
@@ -1554,27 +1554,27 @@
       "image_url": "https://data.lostrelics.io/Items/SpellbindingPowder.jpg",
       "item": "spellbindingpowder",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 2 hours ago 98 items 95.0 10 hours ago 472 items 145.0 10 hours ago 28 items 140.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 4 hours ago 50 items 95.0 7 hours ago 98 items 95.0 15 hours ago 472 items 145.0",
       "trades": [
         {
-          "age": "2 hours ago",
+          "age": "4 hours ago",
+          "quantity": 50,
+          "sale_value": 95.0
+        },
+        {
+          "age": "7 hours ago",
           "quantity": 98,
           "sale_value": 95.0
         },
         {
-          "age": "10 hours ago",
+          "age": "15 hours ago",
           "quantity": 472,
           "sale_value": 145.0
-        },
-        {
-          "age": "10 hours ago",
-          "quantity": 28,
-          "sale_value": 140.0
         }
       ],
       "trade_count": 3,
-      "quantity": 598,
-      "average_unit_price": 136.57190635451505
+      "quantity": 620,
+      "average_unit_price": 133.06451612903226
     },
     {
       "image_url": "https://data.lostrelics.io/Items/PrecisionPotion.jpg",
@@ -1684,10 +1684,10 @@
       "image_url": "https://data.lostrelics.io/Items/ArcaneVelocityPotion.jpg",
       "item": "arcanevelocitypotion",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 1 days ago 1 items 500.0 2 days ago 140 items 340.0 6 days ago 50 items 590.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 2 days ago 1 items 500.0 2 days ago 140 items 340.0 6 days ago 50 items 590.0",
       "trades": [
         {
-          "age": "1 days ago",
+          "age": "2 days ago",
           "quantity": 1,
           "sale_value": 500.0
         },
@@ -1736,20 +1736,20 @@
       "image_url": "https://data.lostrelics.io/Items/FlaskOfMead.jpg",
       "item": "flaskofmead",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 59 days ago 1 items 70.0 59 days ago 1 items 70.0 59 days ago 1 items 70.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 60 days ago 1 items 70.0 60 days ago 1 items 70.0 60 days ago 1 items 70.0",
       "trades": [
         {
-          "age": "59 days ago",
+          "age": "60 days ago",
           "quantity": 1,
           "sale_value": 70.0
         },
         {
-          "age": "59 days ago",
+          "age": "60 days ago",
           "quantity": 1,
           "sale_value": 70.0
         },
         {
-          "age": "59 days ago",
+          "age": "60 days ago",
           "quantity": 1,
           "sale_value": 70.0
         }
@@ -1762,10 +1762,10 @@
       "image_url": "https://data.lostrelics.io/Items/HolyGreyAle.jpg",
       "item": "holygreyale",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 48 days ago 1 items 480.0 56 days ago 1 items 480.0 58 days ago 3 items 480.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 49 days ago 1 items 480.0 56 days ago 1 items 480.0 58 days ago 3 items 480.0",
       "trades": [
         {
-          "age": "48 days ago",
+          "age": "49 days ago",
           "quantity": 1,
           "sale_value": 480.0
         },
@@ -1788,8 +1788,13 @@
       "image_url": "https://data.lostrelics.io/Items/MandateCore.jpg",
       "item": "mandatecore",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 14 days ago 88 items 285.0 14 days ago 10 items 280.0 16 days ago 20 items 285.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 4 hours ago 3 items 170.0 14 days ago 88 items 285.0 14 days ago 10 items 280.0",
       "trades": [
+        {
+          "age": "4 hours ago",
+          "quantity": 3,
+          "sale_value": 170.0
+        },
         {
           "age": "14 days ago",
           "quantity": 88,
@@ -1799,31 +1804,26 @@
           "age": "14 days ago",
           "quantity": 10,
           "sale_value": 280.0
-        },
-        {
-          "age": "16 days ago",
-          "quantity": 20,
-          "sale_value": 285.0
         }
       ],
       "trade_count": 3,
-      "quantity": 118,
-      "average_unit_price": 284.5762711864407
+      "quantity": 101,
+      "average_unit_price": 281.08910891089107
     },
     {
       "image_url": "https://data.lostrelics.io/Items/EliteRangedPotion.jpg",
       "item": "eliterangedpotion",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 4 hours ago 20 items 1980.0 19 hours ago 1 items 1980.0 1 days ago 1 items 1980.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 4 hours ago 1 items 1980.0 9 hours ago 20 items 1980.0 1 days ago 1 items 1980.0",
       "trades": [
         {
           "age": "4 hours ago",
-          "quantity": 20,
+          "quantity": 1,
           "sale_value": 1980.0
         },
         {
-          "age": "19 hours ago",
-          "quantity": 1,
+          "age": "9 hours ago",
+          "quantity": 20,
           "sale_value": 1980.0
         },
         {
@@ -1866,27 +1866,27 @@
       "image_url": "https://data.lostrelics.io/Items/Zukaron.jpg",
       "item": "zukaron",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 1 hour ago 1 items 500.0 15 hours ago 1 items 700.0 16 hours ago 18 items 500.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 2 hours ago 12 items 500.0 6 hours ago 1 items 500.0 20 hours ago 1 items 700.0",
       "trades": [
         {
-          "age": "1 hour ago",
+          "age": "2 hours ago",
+          "quantity": 12,
+          "sale_value": 500.0
+        },
+        {
+          "age": "6 hours ago",
           "quantity": 1,
           "sale_value": 500.0
         },
         {
-          "age": "15 hours ago",
+          "age": "20 hours ago",
           "quantity": 1,
           "sale_value": 700.0
-        },
-        {
-          "age": "16 hours ago",
-          "quantity": 18,
-          "sale_value": 500.0
         }
       ],
       "trade_count": 3,
-      "quantity": 20,
-      "average_unit_price": 510.0
+      "quantity": 14,
+      "average_unit_price": 514.2857142857143
     },
     {
       "image_url": "https://data.lostrelics.io/Items/EliteMagicPotion.jpg",
@@ -1918,20 +1918,20 @@
       "image_url": "https://data.lostrelics.io/Items/Blunanas.jpg",
       "item": "blunanas",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 7 hours ago 1 items 1700.0 16 hours ago 3 items 1700.0 17 hours ago 10 items 2400.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 12 hours ago 1 items 1700.0 21 hours ago 3 items 1700.0 22 hours ago 10 items 2400.0",
       "trades": [
         {
-          "age": "7 hours ago",
+          "age": "12 hours ago",
           "quantity": 1,
           "sale_value": 1700.0
         },
         {
-          "age": "16 hours ago",
+          "age": "21 hours ago",
           "quantity": 3,
           "sale_value": 1700.0
         },
         {
-          "age": "17 hours ago",
+          "age": "22 hours ago",
           "quantity": 10,
           "sale_value": 2400.0
         }
@@ -1944,20 +1944,20 @@
       "image_url": "https://data.lostrelics.io/Items/Goliander.jpg",
       "item": "goliander",
       "status": "retrieved_unverified",
-      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 14 minutes ago 6 items 3390.0 4 hours ago 2 items 3390.0 4 hours ago 2 items 3390.0",
+      "visible_text_sample": "Recent completed trades 3 shown Completed Quantity Sale value 5 hours ago 6 items 3390.0 9 hours ago 2 items 3390.0 9 hours ago 2 items 3390.0",
       "trades": [
         {
-          "age": "14 minutes ago",
+          "age": "5 hours ago",
           "quantity": 6,
           "sale_value": 3390.0
         },
         {
-          "age": "4 hours ago",
+          "age": "9 hours ago",
           "quantity": 2,
           "sale_value": 3390.0
         },
         {
-          "age": "4 hours ago",
+          "age": "9 hours ago",
           "quantity": 2,
           "sale_value": 3390.0
         }
