@@ -1,0 +1,354 @@
+[
+  {
+    "item": "arcanefragmentuncommon",
+    "category": "collectibles"
+  },
+  {
+    "item": "arcanefragmentrare",
+    "category": "collectibles"
+  },
+  {
+    "item": "arcanefragmentepic",
+    "category": "collectibles"
+  },
+  {
+    "item": "luneribond",
+    "category": "virtualitems"
+  },
+  {
+    "item": "enchantedislandscroll",
+    "category": "virtualitems"
+  },
+  {
+    "item": "valortriadtranscendent",
+    "category": "collectibles"
+  },
+  {
+    "item": "discreetmeleepotion",
+    "name": "Discreet Melee Potion",
+    "category": "marketpotions"
+  },
+  {
+    "item": "enhancedmeleepotion",
+    "name": "Enhanced Melee Potion",
+    "category": "marketpotions"
+  },
+  {
+    "item": "elitemeleepotion",
+    "name": "Elite Melee Potion",
+    "category": "marketpotions"
+  },
+  {
+    "item": "bloodrageelixir",
+    "name": "Bloodrage Elixir",
+    "category": "marketpotions"
+  },
+  {
+    "item": "lethaladrenalinepotion",
+    "name": "Lethal Adrenaline Potion",
+    "category": "marketpotions"
+  },
+  {
+    "item": "precisionspeakpotion",
+    "name": "Precision's Peak Potion",
+    "category": "marketpotions"
+  },
+  {
+    "item": "ruthlesspotion",
+    "name": "Ruthless Potion",
+    "category": "marketpotions"
+  },
+  {
+    "item": "transluminationpotion",
+    "name": "Translumination Potion",
+    "category": "marketpotions"
+  },
+  {
+    "item": "dracojuice",
+    "name": "Draco Juice",
+    "category": "marketpotions"
+  },
+  {
+    "item": "guardiansdemisebrew",
+    "name": "Guardian's Demise Brew",
+    "category": "marketpotions"
+  },
+  {
+    "item": "drakkona",
+    "category": "virtualitems"
+  },
+  {
+    "item": "bastionbrew",
+    "name": "Bastion Brew",
+    "category": "marketpotions"
+  },
+  {
+    "item": "mandatefracture",
+    "name": "Mandate Fracture",
+    "category": "marketpotions"
+  },
+  {
+    "item": "kingspopcorn",
+    "category": "virtualitems"
+  },
+  {
+    "item": "nightmarevault",
+    "category": "virtualitems"
+  },
+  {
+    "item": "frostfallvault",
+    "category": "virtualitems"
+  },
+  {
+    "item": "guardianswarchest",
+    "category": "collectibles"
+  },
+  {
+    "item": "guardianssigil",
+    "category": "collectibles"
+  },
+  {
+    "item": "christmaspresent",
+    "category": "virtualitems"
+  },
+  {
+    "item": "descendingnightmarekey",
+    "category": "virtualitems"
+  },
+  {
+    "item": "championscharm",
+    "category": "collectibles"
+  },
+  {
+    "item": "elkingrass",
+    "name": "Elkin Grass",
+    "category": "virtualitems"
+  },
+  {
+    "item": "quaileggs",
+    "category": "virtualitems"
+  },
+  {
+    "item": "rawbrontrout",
+    "category": "marketfish"
+  },
+  {
+    "item": "rawharnvashopper",
+    "category": "marketfish"
+  },
+  {
+    "item": "zestyforafruit",
+    "name": "Zesty Forafruit",
+    "category": "virtualitems"
+  },
+  {
+    "item": "rawsweetwaterminnow",
+    "category": "marketfish"
+  },
+  {
+    "item": "ambergrapes",
+    "name": "Amber Grapes",
+    "category": "virtualitems"
+  },
+  {
+    "item": "rawjungleperch",
+    "category": "marketfish"
+  },
+  {
+    "item": "rawwildseabass",
+    "category": "marketfish"
+  },
+  {
+    "item": "noxiousdeathcap",
+    "name": "Noxious Deathcap",
+    "category": "virtualitems"
+  },
+  {
+    "item": "rawamaranthineeel",
+    "category": "marketfish"
+  },
+  {
+    "item": "mulfiddichcoconut",
+    "category": "virtualitems"
+  },
+  {
+    "item": "emenirebamboo",
+    "name": "Emenire Bamboo",
+    "category": "virtualitems"
+  },
+  {
+    "item": "moltenconeflower",
+    "name": "Molten Coneflower",
+    "category": "virtualitems"
+  },
+  {
+    "item": "rawelectricemperor",
+    "category": "marketfish"
+  },
+  {
+    "item": "rawgildedsnapper",
+    "category": "marketfish"
+  },
+  {
+    "item": "rawmessanticcrab",
+    "category": "marketfish"
+  },
+  {
+    "item": "pacificpeach",
+    "category": "virtualitems"
+  },
+  {
+    "item": "dracoberries",
+    "name": "Dracoberries",
+    "category": "virtualitems"
+  },
+  {
+    "item": "rawayorkesquid",
+    "category": "marketfish"
+  },
+  {
+    "item": "rawkraakencarp",
+    "category": "marketfish"
+  },
+  {
+    "item": "oskfoil",
+    "name": "Oskfoil",
+    "category": "virtualitems"
+  },
+  {
+    "item": "rawlongnoselobber",
+    "category": "marketfish"
+  },
+  {
+    "item": "angelroot",
+    "name": "Angelroot",
+    "category": "virtualitems"
+  },
+  {
+    "item": "demonaria",
+    "name": "Demonaria",
+    "category": "virtualitems"
+  },
+  {
+    "item": "nepholia",
+    "name": "Nepholia",
+    "category": "virtualitems"
+  },
+  {
+    "item": "rawchimeratrout",
+    "category": "marketfish"
+  },
+  {
+    "item": "rawdinoray",
+    "category": "marketfish"
+  },
+  {
+    "item": "rawflopper",
+    "category": "marketfish"
+  },
+  {
+    "item": "bonedust",
+    "name": "Bone Dust",
+    "category": "virtualitems"
+  },
+  {
+    "item": "discreetrangedpotion",
+    "name": "Discreet Ranged Potion",
+    "category": "marketpotions"
+  },
+  {
+    "item": "discreetmagicpotion",
+    "name": "Discreet Magic Potion",
+    "category": "marketpotions"
+  },
+  {
+    "item": "runedust",
+    "name": "Rune Dust",
+    "category": "virtualitems"
+  },
+  {
+    "item": "spellbindingpowder",
+    "name": "Spellbinding Powder",
+    "category": "virtualitems"
+  },
+  {
+    "item": "precisionpotion",
+    "name": "Precision Potion",
+    "category": "marketpotions"
+  },
+  {
+    "item": "enhancedrangedpotion",
+    "name": "Enhanced Ranged Potion",
+    "category": "marketpotions"
+  },
+  {
+    "item": "enhancedmagicpotion",
+    "name": "Enhanced Magic Potion",
+    "category": "marketpotions"
+  },
+  {
+    "item": "bullseyebrew",
+    "name": "Bullseye Brew",
+    "category": "marketpotions"
+  },
+  {
+    "item": "arcanevelocitypotion",
+    "name": "Arcane Velocity Potion",
+    "category": "marketpotions"
+  },
+  {
+    "item": "overmorphpotion",
+    "name": "Overmorph Potion",
+    "category": "marketpotions"
+  },
+  {
+    "item": "flaskofmead",
+    "name": "Flask of Mead",
+    "category": "virtualitems"
+  },
+  {
+    "item": "holygreyale",
+    "name": "Holy Grey Ale",
+    "category": "virtualitems"
+  },
+  {
+    "item": "mandatecore",
+    "name": "Mandate Core",
+    "category": "virtualitems"
+  },
+  {
+    "item": "eliterangedpotion",
+    "name": "Elite Ranged Potion",
+    "category": "marketpotions"
+  },
+  {
+    "item": "heamadomduskcap",
+    "name": "Heamadom Duskcap",
+    "category": "virtualitems"
+  },
+  {
+    "item": "zukaron",
+    "name": "Zukaron",
+    "category": "virtualitems"
+  },
+  {
+    "item": "elitemagicpotion",
+    "name": "Elite Magic Potion",
+    "category": "marketpotions"
+  },
+  {
+    "item": "blunanas",
+    "name": "Blunanas",
+    "category": "virtualitems"
+  },
+  {
+    "item": "goliander",
+    "name": "Goliander",
+    "category": "virtualitems"
+  },
+  {
+    "item": "devilsbloom",
+    "name": "Devil's Bloom",
+    "category": "virtualitems"
+  }
+]
