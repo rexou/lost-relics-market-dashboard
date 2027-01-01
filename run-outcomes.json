@@ -1,13 +1,6 @@
 {
   "rewards": [
     {
-      "item": "christmaspresent",
-      "source": "floor",
-      "chance": 1,
-      "quantity": 1,
-      "currency": "gold"
-    },
-    {
       "item": "nightmarevault",
       "source": "Paragon",
       "chance": 0.01,
@@ -46,5 +39,6 @@
       "keysPerCraft": 1,
       "rareFragments": 1.5
     }
-  }
+  },
+  "seasonalRewardNote": "Christmas Present excluded from current revenue estimates because its market page returns HTTP 410; actual loot removal not independently confirmed."
 }
